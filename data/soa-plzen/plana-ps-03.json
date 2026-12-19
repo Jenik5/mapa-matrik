@@ -1,0 +1,238 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plana-ps-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/plana-ps-03",
+ "signature": "Planá (PS) 03",
+ "parish": "Planá",
+ "district": "Plzeň-sever",
+ "places": [
+  "Břízsko",
+  "Česká Bříza",
+  "Čivice",
+  "Dobříč",
+  "Hromnice",
+  "Chotiná",
+  "Jarov",
+  "Kaceřov",
+  "Koryta",
+  "Kostelec",
+  "Liblín",
+  "Nadryby",
+  "Nynice",
+  "Olešná",
+  "Planá",
+  "Robčice",
+  "Žichlice"
+ ],
+ "place_codes": {
+  "Břízsko": 15091,
+  "Česká Bříza": 21253,
+  "Čivice": 24023,
+  "Dobříč": 27774,
+  "Hromnice": 48321,
+  "Chotiná": 48330,
+  "Jarov": 57622,
+  "Kaceřov": 61581,
+  "Koryta": 69680,
+  "Kostelec": 101117,
+  "Liblín": 82996,
+  "Nadryby": 101125,
+  "Nynice": 108391,
+  "Olešná": 110256,
+  "Planá": 108405,
+  "Robčice": 15105,
+  "Žichlice": 48348
+ },
+ "records": {
+  "N": "1732–1762",
+  "iN": "1732–1762",
+  "O": "1732–1762",
+  "Z": "1732–1762"
+ },
+ "scans": 323,
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1745,
+   "page": "150–151",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1748,
+   "page": "176–177",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1748,
+   "page": "178–179",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1754,
+   "year_to": 1755,
+   "page": "244–245",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1758,
+   "page": "266–267",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1759,
+   "year_to": 1760,
+   "page": "288–289",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 214,
+   "type": "O",
+   "year": 1743,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 215,
+   "type": "O",
+   "year": 1744,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 221,
+   "type": "O",
+   "year": 1747,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 238,
+   "type": "O",
+   "year": 1758,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 239,
+   "type": "O",
+   "year": 1758,
+   "year_to": 1759,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 240,
+   "type": "O",
+   "year": 1759,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 241,
+   "type": "O",
+   "year": 1759,
+   "year_to": 1760,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 310,
+   "type": "Z",
+   "year": 1754,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 311,
+   "type": "Z",
+   "year": 1754,
+   "year_to": 1755,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 312,
+   "type": "Z",
+   "year": 1755,
+   "year_to": 1756,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 313,
+   "type": "Z",
+   "year": 1756,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 314,
+   "type": "Z",
+   "year": 1756,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 315,
+   "type": "Z",
+   "year": 1756,
+   "year_to": 1757,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 316,
+   "type": "Z",
+   "year": 1757,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 317,
+   "type": "Z",
+   "year": 1757,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 318,
+   "type": "Z",
+   "year": 1757,
+   "year_to": 1758,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 319,
+   "type": "Z",
+   "year": 1758,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 320,
+   "type": "Z",
+   "year": 1758,
+   "year_to": 1759,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 321,
+   "type": "Z",
+   "year": 1759,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 322,
+   "type": "Z",
+   "year": 1759,
+   "by": "Jenik5"
+  }
+ ],
+ "notes": [
+  "Na sn. 322 končí zemřelí rokem 1759. Pokračování pro roky 1760–1762 je podle popisu archivu před oddanými."
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-19"
+  }
+ ]
+}

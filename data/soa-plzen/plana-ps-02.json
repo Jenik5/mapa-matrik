@@ -1,0 +1,134 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plana-ps-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/plana-ps-02",
+ "signature": "Planá (PS) 02",
+ "parish": "Planá",
+ "district": "Plzeň-sever",
+ "places": [
+  "Česká Bříza",
+  "Čivice",
+  "Dobříč",
+  "Hromnice",
+  "Chotiná",
+  "Jarov",
+  "Kaceřov",
+  "Koryta",
+  "Kostelec",
+  "Liblín",
+  "Nadryby",
+  "Nynice",
+  "Olešná",
+  "Planá",
+  "Robčice",
+  "Žichlice"
+ ],
+ "place_codes": {
+  "Česká Bříza": 21253,
+  "Čivice": 24023,
+  "Dobříč": 27774,
+  "Hromnice": 48321,
+  "Chotiná": 48330,
+  "Jarov": 57622,
+  "Kaceřov": 61581,
+  "Koryta": 69680,
+  "Kostelec": 101117,
+  "Liblín": 82996,
+  "Nadryby": 101125,
+  "Nynice": 108391,
+  "Olešná": 110256,
+  "Planá": 108405,
+  "Robčice": 15105,
+  "Žichlice": 48348
+ },
+ "records": {
+  "N": "1708–1731",
+  "iN": "1708–1731",
+  "O": "1708–1731",
+  "Z": "1708–1731"
+ },
+ "scans": 231,
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1709,
+   "year_to": 1710,
+   "page": "8–9",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1711,
+   "year_to": 1712,
+   "page": "20–21",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1714,
+   "page": "36–37",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1716,
+   "page": "52–53",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1716,
+   "page": "54–55",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1722,
+   "page": "132–133",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1724,
+   "page": "160–161",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1721,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 186,
+   "type": "iN",
+   "letters": "N–S",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 187,
+   "type": "iN",
+   "letters": "S–Z",
+   "by": "Jenik5"
+  }
+ ],
+ "notes": [
+  "Rejstřík narozených je vložen mezi oddíly oddaných a zemřelých."
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-19"
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plana-ps-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/plana-ps-06",
+ "signature": "Planá (PS) 06",
+ "parish": "Planá",
+ "district": "Plzeň-sever",
+ "places": [
+  "Čivice"
+ ],
+ "place_codes": {
+  "Čivice": 24023
+ },
+ "aliases": {
+  "Čivice": [
+   "Čívice",
+   "Čiwitz",
+   "Tschiwitz"
+  ]
+ },
+ "records": {
+  "N": "1784–1821",
+  "iN": "1784–1821",
+  "O": "1785–1820",
+  "Z": "1784–1821"
+ },
+ "scans": 53,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1785,
+   "page": "fol. 3",
+   "place": "Čivice",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1785,
+   "year_to": 1787,
+   "page": "fol. 4",
+   "place": "Čivice",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1788,
+   "year_to": 1790,
+   "page": "fol. 5",
+   "place": "Čivice",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1792,
+   "page": "fol. 6",
+   "place": "Čivice",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1792,
+   "year_to": 1793,
+   "page": "fol. 7",
+   "place": "Čivice",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1794,
+   "year_to": 1796,
+   "page": "fol. 8",
+   "place": "Čivice",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1796,
+   "year_to": 1797,
+   "page": "fol. 9",
+   "place": "Čivice",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1797,
+   "year_to": 1801,
+   "page": "fol. 10",
+   "place": "Čivice",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1801,
+   "year_to": 1803,
+   "page": "fol. 11",
+   "place": "Čivice",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 32,
+   "type": "iN",
+   "letters": "P–S",
+   "page": "fol. 39",
+   "place": "Čivice",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 33,
+   "type": "iN",
+   "letters": "S–W",
+   "page": "fol. 40",
+   "place": "Čivice",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1788,
+   "page": "fol. 42",
+   "place": "Čivice",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1798,
+   "year_to": 1802,
+   "page": "fol. 66",
+   "place": "Čivice",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1803,
+   "year_to": 1807,
+   "page": "fol. 67",
+   "place": "Čivice",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1819,
+   "year_to": 1821,
+   "page": "fol. 72",
+   "place": "Čivice",
+   "by": "Jenik5"
+  }
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-19"
+  }
+ ]
+}

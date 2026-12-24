@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4467",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4467",
+ "signature": "O 1833–1882, kniha č. 1972, sv. IV",
+ "parish": "Troubsko",
+ "district": "Brno-venkov",
+ "places": [
+  "Troubsko",
+  "Bosonohy",
+  "Ostopovice",
+  "Popůvky"
+ ],
+ "place_codes": {
+  "Troubsko": 168718,
+  "Bosonohy": 411680,
+  "Ostopovice": 113395,
+  "Popůvky": 125873
+ },
+ "aliases": {
+  "Troubsko": [
+   "Strutz",
+   "Struz",
+   "Trautz"
+  ],
+  "Bosonohy": [
+   "Parfuß",
+   "Parfus",
+   "Barfuß"
+  ],
+  "Ostopovice": [
+   "Wostopowitz"
+  ]
+ },
+ "records": {
+  "O": "1833–1882"
+ },
+ "scans": 218,
+ "language": "němčina",
+ "order": "by_village",
+ "index": {
+  "volume": "mza-brno/4470"
+ },
+ "points": [
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1838,
+   "months": "IX",
+   "page": "fol. 16",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1869,
+   "months": "VI",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "65–141",
+   "type": "O",
+   "place": "Bosonohy"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl s vlastním číslováním folií.",
+  "Měsíce a roky bodů jsou podle přečtených zápisů, na snímku mohou být i další."
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-24"
+  }
+ ]
+}

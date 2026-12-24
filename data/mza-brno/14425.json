@@ -1,0 +1,1483 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "14425",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14425",
+ "signature": "Z 1866–1949, kniha č. 1977",
+ "parish": "Troubsko",
+ "district": "Brno-venkov",
+ "places": [
+  "Troubsko",
+  "Bosonohy",
+  "Ostopovice",
+  "Popůvky"
+ ],
+ "place_codes": {
+  "Troubsko": 168718,
+  "Bosonohy": 411680,
+  "Ostopovice": 113395,
+  "Popůvky": 125873
+ },
+ "aliases": {
+  "Troubsko": [
+   "Strutz",
+   "Struz",
+   "Trautz"
+  ],
+  "Bosonohy": [
+   "Parfuß",
+   "Parfus",
+   "Barfuß"
+  ],
+  "Ostopovice": [
+   "Wostopowitz"
+  ]
+ },
+ "records": {
+  "Z": "1866–1949"
+ },
+ "scans": 404,
+ "language": "němčina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1866,
+   "months": "I–VIII",
+   "page": "1",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1866,
+   "months": "VIII",
+   "page": "2–3",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1866,
+   "months": "IX–X",
+   "page": "4–5",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1866,
+   "year_to": 1867,
+   "months": "X–VI",
+   "page": "6–7",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1867,
+   "months": "VI–XII",
+   "page": "8–9",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1867,
+   "year_to": 1868,
+   "months": "XII–V",
+   "page": "8–9",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1868,
+   "year_to": 1869,
+   "months": "V–II",
+   "page": "10–11",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1869,
+   "months": "II–XII",
+   "page": "12–13",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1870,
+   "months": "II–IX",
+   "page": "14–15",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1870,
+   "year_to": 1871,
+   "months": "IX–VII",
+   "page": "16–17",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1871,
+   "months": "VIII–XII",
+   "page": "18–19",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1872,
+   "months": "I–VII",
+   "page": "20–21",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1872,
+   "months": "VII–X",
+   "page": "22–23",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1872,
+   "year_to": 1873,
+   "months": "X–IV",
+   "page": "24–25",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1873,
+   "months": "IV–XI",
+   "page": "26–27",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1874,
+   "months": "I–VIII",
+   "page": "28–29",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1874,
+   "year_to": 1875,
+   "months": "VIII–II",
+   "page": "30–31",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1875,
+   "months": "II–X",
+   "page": "32–33",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1875,
+   "year_to": 1876,
+   "months": "X–II",
+   "page": "34–35",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1876,
+   "year_to": 1877,
+   "months": "III–I",
+   "page": "36–37",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1877,
+   "months": "I–X",
+   "page": "38–39",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1877,
+   "months": "X–XII",
+   "page": "40–41",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1878,
+   "months": "I–V",
+   "page": "42–43",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1878,
+   "year_to": 1879,
+   "months": "V–III",
+   "page": "44–45",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1879,
+   "months": "IV–XII",
+   "page": "46–47",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1880,
+   "months": "I–VIII",
+   "page": "48–49",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1880,
+   "year_to": 1881,
+   "months": "VIII–IV",
+   "page": "50–51",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1881,
+   "months": "IV–XI",
+   "page": "52–53",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1881,
+   "year_to": 1882,
+   "months": "X–VI",
+   "page": "54–55",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1882,
+   "months": "VI–XII",
+   "page": "56–57",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1882,
+   "year_to": 1883,
+   "months": "XII–VIII",
+   "page": "58–59",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1883,
+   "year_to": 1884,
+   "months": "VIII–III",
+   "page": "60–61",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1884,
+   "months": "III–VII",
+   "page": "62–63",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1884,
+   "months": "VIII–XII",
+   "page": "64–65",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1885,
+   "months": "I–V",
+   "page": "66–67",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1885,
+   "months": "V–X",
+   "page": "68–69",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1885,
+   "year_to": 1886,
+   "months": "X–VI",
+   "page": "70–71",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 161,
+   "type": "Z",
+   "year": 1886,
+   "months": "VII–XII",
+   "page": "72–73",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1886,
+   "year_to": 1887,
+   "months": "XII–III",
+   "page": "74–75",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1887,
+   "year_to": 1888,
+   "months": "III–I",
+   "page": "76–77",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 164,
+   "type": "Z",
+   "year": 1888,
+   "months": "I–VII",
+   "page": "78–79",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1888,
+   "year_to": 1889,
+   "months": "VIII–III",
+   "page": "80–81",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1889,
+   "months": "III–XI",
+   "page": "82–83",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1889,
+   "year_to": 1890,
+   "months": "XII–I",
+   "page": "84–85",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1890,
+   "months": "I–V",
+   "page": "86–87",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 169,
+   "type": "Z",
+   "year": 1890,
+   "months": "V–IX",
+   "page": "88–89",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1890,
+   "year_to": 1891,
+   "months": "IX–IV",
+   "page": "90–91",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1891,
+   "months": "IV–IX",
+   "page": "92–93",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1891,
+   "year_to": 1892,
+   "months": "IX–III",
+   "page": "94–95",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1892,
+   "months": "IV–XI",
+   "page": "96–97",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1892,
+   "year_to": 1893,
+   "months": "XI–IV",
+   "page": "98–99",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1893,
+   "months": "V–XII",
+   "page": "100–101",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1893,
+   "year_to": 1894,
+   "months": "XII–IV",
+   "page": "102–103",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 177,
+   "type": "Z",
+   "year": 1894,
+   "months": "V–X",
+   "page": "104–105",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1894,
+   "year_to": 1895,
+   "months": "XII–IX",
+   "page": "106–107",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1895,
+   "year_to": 1896,
+   "months": "X–II",
+   "page": "108–109",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1896,
+   "months": "II–V",
+   "page": "110–111",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1896,
+   "months": "V–XI",
+   "page": "112–113",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1897,
+   "months": "I–VII",
+   "page": "114–115",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 183,
+   "type": "Z",
+   "year": 1897,
+   "year_to": 1898,
+   "months": "VII–VI",
+   "page": "116–117",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1898,
+   "months": "VI–XII",
+   "page": "118–119",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1899,
+   "months": "I–VI",
+   "page": "120–121",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1899,
+   "months": "VII–XII",
+   "page": "122–123",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1900,
+   "months": "I–VIII",
+   "page": "124–125",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1900,
+   "year_to": 1901,
+   "months": "VIII–III",
+   "page": "126–127",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "year": 1901,
+   "months": "III–XII",
+   "page": "128–129",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1902,
+   "months": "I–VII",
+   "page": "130–131",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1902,
+   "year_to": 1903,
+   "months": "VII–IV",
+   "page": "132–133",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1903,
+   "months": "IV–VII",
+   "page": "134–135",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1903,
+   "months": "VII–IX",
+   "page": "134–135",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1903,
+   "year_to": 1904,
+   "months": "IX–II",
+   "page": "136–137",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1904,
+   "months": "II–VII",
+   "page": "138–139",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1904,
+   "year_to": 1905,
+   "months": "IX–III",
+   "page": "140–141",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 197,
+   "type": "Z",
+   "year": 1905,
+   "months": "III–X",
+   "page": "142–143",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1905,
+   "year_to": 1906,
+   "months": "X–VI",
+   "page": "144–145",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 199,
+   "type": "Z",
+   "year": 1906,
+   "months": "VII–XII",
+   "page": "146–147",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1907,
+   "months": "I–VI",
+   "page": "148–149",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 201,
+   "type": "Z",
+   "year": 1907,
+   "year_to": 1908,
+   "months": "VII–II",
+   "page": "149–150",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1908,
+   "months": "II–VIII",
+   "page": "151–152",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 203,
+   "type": "Z",
+   "year": 1908,
+   "year_to": 1909,
+   "months": "VIII–II",
+   "page": "153–154",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1909,
+   "months": "III–X",
+   "page": "155–156",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1909,
+   "year_to": 1910,
+   "months": "XI–III",
+   "page": "157–158",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1910,
+   "months": "IV–XI",
+   "page": "159–160",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1910,
+   "year_to": 1911,
+   "months": "XII–IV",
+   "page": "161–162",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 208,
+   "type": "Z",
+   "year": 1911,
+   "months": "IV–VIII",
+   "page": "163–164",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 209,
+   "type": "Z",
+   "year": 1911,
+   "months": "VIII–XII",
+   "page": "165–166",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1912,
+   "months": "I–IV",
+   "page": "167–168",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1912,
+   "months": "V–VIII",
+   "page": "169–170",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 212,
+   "type": "Z",
+   "year": 1912,
+   "year_to": 1913,
+   "months": "IX–III",
+   "page": "171–172",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1913,
+   "months": "III–IX",
+   "page": "173–174",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1913,
+   "year_to": 1914,
+   "months": "X–III",
+   "page": "175–176",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 215,
+   "type": "Z",
+   "year": 1914,
+   "months": "III–VIII",
+   "page": "177–178",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 216,
+   "type": "Z",
+   "year": 1914,
+   "months": "VIII–XI",
+   "page": "179–180",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1914,
+   "year_to": 1915,
+   "months": "XI–III",
+   "page": "181–182",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 218,
+   "type": "Z",
+   "year": 1915,
+   "months": "III–XI",
+   "page": "183–184",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 219,
+   "type": "Z",
+   "year": 1916,
+   "months": "I–VIII",
+   "page": "185–186",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 220,
+   "type": "Z",
+   "year": 1916,
+   "months": "IX–XI",
+   "page": "187–188",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 221,
+   "type": "Z",
+   "year": 1917,
+   "months": "II–VII",
+   "page": "189–190",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 222,
+   "type": "Z",
+   "year": 1917,
+   "months": "IX–XII",
+   "page": "191–192",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 223,
+   "type": "Z",
+   "year": 1918,
+   "months": "I–VII",
+   "page": "193–194",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 224,
+   "type": "Z",
+   "year": 1918,
+   "months": "VIII–XI",
+   "page": "195–196",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 225,
+   "type": "Z",
+   "year": 1919,
+   "months": "I–X",
+   "page": "197–198",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 226,
+   "type": "Z",
+   "year": 1919,
+   "year_to": 1920,
+   "months": "XII–III",
+   "page": "199–200",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 227,
+   "type": "Z",
+   "year": 1920,
+   "months": "IV–IX",
+   "page": "201–202",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 228,
+   "type": "Z",
+   "year": 1920,
+   "year_to": 1921,
+   "months": "X–III",
+   "page": "203–204",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 229,
+   "type": "Z",
+   "year": 1921,
+   "months": "IV–VIII",
+   "page": "205–206",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 230,
+   "type": "Z",
+   "year": 1921,
+   "year_to": 1922,
+   "months": "VIII–IV",
+   "page": "207–208",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 231,
+   "type": "Z",
+   "year": 1922,
+   "months": "V–XII",
+   "page": "209–210",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 232,
+   "type": "Z",
+   "year": 1923,
+   "months": "I–IX",
+   "page": "211–212",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 233,
+   "type": "Z",
+   "year": 1923,
+   "year_to": 1924,
+   "months": "IX–V",
+   "page": "213–214",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 234,
+   "type": "Z",
+   "year": 1924,
+   "months": "V–XII",
+   "page": "215–216",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1925,
+   "months": "I–VI",
+   "page": "217–218",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1925,
+   "months": "VI–XII",
+   "page": "219–220",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1926,
+   "months": "I–VII",
+   "page": "221–222",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1926,
+   "year_to": 1927,
+   "months": "VIII–VI",
+   "page": "223–224",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 239,
+   "type": "Z",
+   "year": 1927,
+   "months": "VI–XII",
+   "page": "225–226",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 240,
+   "type": "Z",
+   "year": 1928,
+   "months": "I–VII",
+   "page": "227–228",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 241,
+   "type": "Z",
+   "year": 1928,
+   "months": "VII–XII",
+   "page": "229–230",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 242,
+   "type": "Z",
+   "year": 1928,
+   "year_to": 1929,
+   "months": "XII–IV",
+   "page": "231–232",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 243,
+   "type": "Z",
+   "year": 1929,
+   "months": "VI–XII",
+   "page": "233–234",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 244,
+   "type": "Z",
+   "year": 1929,
+   "year_to": 1930,
+   "months": "XII–VI",
+   "page": "235–236",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 245,
+   "type": "Z",
+   "year": 1930,
+   "year_to": 1931,
+   "months": "VI–V",
+   "page": "237–238",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 246,
+   "type": "Z",
+   "year": 1931,
+   "year_to": 1932,
+   "months": "VI–IV",
+   "page": "239–240",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 247,
+   "type": "Z",
+   "year": 1932,
+   "months": "V–XII",
+   "page": "241–242",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 248,
+   "type": "Z",
+   "year": 1933,
+   "months": "I–IX",
+   "page": "243–244",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 249,
+   "type": "Z",
+   "year": 1933,
+   "year_to": 1934,
+   "months": "X–VI",
+   "page": "245–246",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "year": 1934,
+   "year_to": 1935,
+   "months": "VIII–VIII",
+   "page": "247–248",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 251,
+   "type": "Z",
+   "year": 1935,
+   "year_to": 1936,
+   "months": "IX–VIII",
+   "page": "249–250",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 252,
+   "type": "Z",
+   "year": 1936,
+   "year_to": 1937,
+   "months": "IX–VIII",
+   "page": "251–252",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 253,
+   "type": "Z",
+   "year": 1937,
+   "year_to": 1938,
+   "months": "VIII–X",
+   "page": "253–254",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 254,
+   "type": "Z",
+   "year": 1938,
+   "year_to": 1939,
+   "months": "XI–V",
+   "page": "255–256",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 255,
+   "type": "Z",
+   "year": 1939,
+   "year_to": 1940,
+   "months": "VI–III",
+   "page": "257–258",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 256,
+   "type": "Z",
+   "year": 1940,
+   "year_to": 1941,
+   "months": "IV–II",
+   "page": "259–260",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 257,
+   "type": "Z",
+   "year": 1941,
+   "months": "III–XI",
+   "page": "261–262",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 258,
+   "type": "Z",
+   "year": 1941,
+   "year_to": 1942,
+   "months": "XI–IV",
+   "page": "263–264",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 259,
+   "type": "Z",
+   "year": 1942,
+   "months": "IV–XI",
+   "page": "265–266",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 260,
+   "type": "Z",
+   "year": 1942,
+   "year_to": 1943,
+   "months": "XI–II",
+   "page": "267–268",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 261,
+   "type": "Z",
+   "year": 1943,
+   "months": "II–IV",
+   "page": "269–270",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 262,
+   "type": "Z",
+   "year": 1943,
+   "months": "IV–X",
+   "page": "271–272",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 263,
+   "type": "Z",
+   "year": 1943,
+   "year_to": 1944,
+   "months": "XI–I",
+   "page": "273–274",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 264,
+   "type": "Z",
+   "year": 1944,
+   "months": "II–IV",
+   "page": "275–276",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 265,
+   "type": "Z",
+   "year": 1944,
+   "months": "V–XII",
+   "page": "277–278",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 266,
+   "type": "Z",
+   "year": 1945,
+   "months": "I–V",
+   "page": "279–280",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 267,
+   "type": "Z",
+   "year": 1945,
+   "months": "IV–IX",
+   "page": "281–282",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 268,
+   "type": "Z",
+   "year": 1945,
+   "months": "IX–XII",
+   "page": "283–284",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 269,
+   "type": "Z",
+   "year": 1945,
+   "year_to": 1946,
+   "months": "XII–IV",
+   "page": "283–284",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 270,
+   "type": "Z",
+   "year": 1946,
+   "months": "V–X",
+   "page": "285–286",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 271,
+   "type": "Z",
+   "year": 1946,
+   "year_to": 1947,
+   "months": "XI–IX",
+   "page": "287–288",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 272,
+   "type": "Z",
+   "year": 1947,
+   "year_to": 1948,
+   "months": "IX–IV",
+   "page": "289–290",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 273,
+   "type": "Z",
+   "year": 1948,
+   "year_to": 1949,
+   "months": "VII–VI",
+   "page": "291–292",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 274,
+   "type": "Z",
+   "year": 1949,
+   "months": "IX–XII",
+   "page": "293–294",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "124–274",
+   "type": "Z",
+   "place": "Bosonohy",
+   "years": "1866–1949"
+  }
+ ],
+ "notes": [
+  "Snímky 128 a 129, 192 a 193, 268 a 269 mají stejná čísla stran.",
+  "Oddíl Bosonohy je zmapovaný celý, ostatní obce ne."
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-24"
+  }
+ ]
+}

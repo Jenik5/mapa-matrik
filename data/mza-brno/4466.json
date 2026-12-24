@@ -1,0 +1,191 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4466",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4466",
+ "signature": "O 1784–1832, kniha č. 1971, sv. III",
+ "parish": "Troubsko",
+ "district": "Brno-venkov",
+ "places": [
+  "Troubsko",
+  "Bosonohy",
+  "Ostopovice",
+  "Popůvky"
+ ],
+ "place_codes": {
+  "Troubsko": 168718,
+  "Bosonohy": 411680,
+  "Ostopovice": 113395,
+  "Popůvky": 125873
+ },
+ "aliases": {
+  "Troubsko": [
+   "Strutz",
+   "Struz",
+   "Trautz"
+  ],
+  "Bosonohy": [
+   "Parfuß",
+   "Parfus",
+   "Barfuß"
+  ],
+  "Ostopovice": [
+   "Wostopowitz"
+  ]
+ },
+ "records": {
+  "O": "1784–1832"
+ },
+ "scans": 95,
+ "language": "němčina",
+ "order": "by_village",
+ "index": {
+  "volume": "mza-brno/4470"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1802,
+   "months": "XI",
+   "page": "fol. 16",
+   "place": "Troubsko",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1785,
+   "months": "V",
+   "page": "fol. 1",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1791,
+   "page": "fol. 5",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1792,
+   "months": "II",
+   "page": "fol. 6",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1795,
+   "months": "II",
+   "page": "fol. 8",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1797,
+   "year_to": 1799,
+   "page": "fol. 10–11",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1800,
+   "year_to": 1801,
+   "months": "II–XI",
+   "page": "fol. 12–13",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1802,
+   "months": "II–XI",
+   "page": "fol. 14–15",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1805,
+   "months": "I",
+   "page": "fol. 17",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1806,
+   "year_to": 1808,
+   "page": "fol. 18",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1810,
+   "months": "IX",
+   "page": "fol. 21",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1813,
+   "year_to": 1814,
+   "page": "fol. 22–23",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1816,
+   "year_to": 1818,
+   "page": "fol. 24–25",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1811,
+   "year_to": 1814,
+   "page": "fol. 12–13",
+   "place": "Ostopovice",
+   "by": "Jenik5"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "30–61",
+   "type": "O",
+   "place": "Bosonohy"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl s vlastním číslováním folií.",
+  "Měsíce a roky bodů jsou podle přečtených zápisů, na snímku mohou být i další."
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-24"
+  }
+ ]
+}

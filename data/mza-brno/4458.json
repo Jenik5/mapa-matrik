@@ -1,0 +1,940 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4458",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4458",
+ "signature": "N 1642–1742, O 1650–1742, Z 1667–1742, kniha č. 1956",
+ "parish": "Troubsko",
+ "district": "Brno-venkov",
+ "places": [
+  "Troubsko",
+  "Bosonohy",
+  "Ostopovice",
+  "Popůvky"
+ ],
+ "place_codes": {
+  "Troubsko": 168718,
+  "Bosonohy": 411680,
+  "Ostopovice": 113395,
+  "Popůvky": 125873
+ },
+ "aliases": {
+  "Troubsko": [
+   "Strutz",
+   "Struz",
+   "Trautz"
+  ],
+  "Bosonohy": [
+   "Parfuß",
+   "Parfus",
+   "Barfuß"
+  ],
+  "Ostopovice": [
+   "Wostopowitz"
+  ]
+ },
+ "records": {
+  "N": "1642–1742",
+  "O": "1650–1742",
+  "Z": "1667–1742"
+ },
+ "scans": 292,
+ "language": "čeština, latina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1658,
+   "months": "I",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1660,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1663,
+   "months": "VI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1665,
+   "year_to": 1666,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1668,
+   "months": "IV",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1669,
+   "months": "VIII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1670,
+   "months": "III",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1672,
+   "months": "VI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1673,
+   "months": "VII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1676,
+   "months": "VI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1677,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1678,
+   "year_to": 1679,
+   "months": "IX–IV",
+   "page": "54–55",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1681,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1684,
+   "months": "V",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1688,
+   "months": "VI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1689,
+   "months": "I",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1689,
+   "months": "I",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1693,
+   "months": "IV",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1693,
+   "months": "IX",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1694,
+   "months": "II",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1695,
+   "months": "VIII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1695,
+   "year_to": 1696,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1697,
+   "months": "IX",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1698,
+   "months": "IX",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1700,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1703,
+   "months": "VI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1706,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1710,
+   "months": "IV",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1711,
+   "months": "VI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1713,
+   "months": "III–IV",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1714,
+   "months": "VII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1716,
+   "months": "V",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1717,
+   "months": "II",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1717,
+   "months": "VIII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1719,
+   "months": "II",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1720,
+   "months": "I",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1721,
+   "months": "VII–VIII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1722,
+   "months": "II",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1722,
+   "months": "V",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1725,
+   "months": "III–IV",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1725,
+   "months": "VIII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1726,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1726,
+   "months": "XII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1727,
+   "months": "VI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1730,
+   "months": "VII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1731,
+   "months": "VI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1734,
+   "months": "VIII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1734,
+   "months": "IX",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1735,
+   "months": "VI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1737,
+   "months": "I",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1737,
+   "months": "XII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1738,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1740,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1741,
+   "months": "VIII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1742,
+   "months": "I",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 174,
+   "type": "O",
+   "year": 1666,
+   "months": "VIII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1673,
+   "year_to": 1674,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1677,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 184,
+   "type": "O",
+   "year": 1682,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 185,
+   "type": "O",
+   "year": 1686,
+   "months": "I",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 187,
+   "type": "O",
+   "year": 1687,
+   "months": "I",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 188,
+   "type": "O",
+   "year": 1689,
+   "months": "I",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 189,
+   "type": "O",
+   "year": 1690,
+   "months": "I",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 191,
+   "type": "O",
+   "year": 1692,
+   "months": "I–XI",
+   "page": "42–43",
+   "note": "nadpis 1692 na levé straně, nad ním konec předchozího roku",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 192,
+   "type": "O",
+   "year": 1693,
+   "year_to": 1694,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 193,
+   "type": "O",
+   "year": 1695,
+   "months": "II",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1698,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1708,
+   "year_to": 1709,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 201,
+   "type": "O",
+   "year": 1711,
+   "months": "I",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 203,
+   "type": "O",
+   "year": 1714,
+   "months": "I",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 204,
+   "type": "O",
+   "year": 1715,
+   "months": "VIII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1717,
+   "months": "X–XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 206,
+   "type": "O",
+   "year": 1719,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 208,
+   "type": "O",
+   "year": 1721,
+   "months": "VIII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 211,
+   "type": "O",
+   "year": 1724,
+   "months": "I",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 212,
+   "type": "O",
+   "year": 1724,
+   "year_to": 1725,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 213,
+   "type": "O",
+   "year": 1725,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 214,
+   "type": "O",
+   "year": 1727,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 217,
+   "type": "O",
+   "year": 1729,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 219,
+   "type": "O",
+   "year": 1734,
+   "months": "I–II",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 223,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1736,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 224,
+   "type": "O",
+   "year": 1737,
+   "months": "II",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 225,
+   "type": "O",
+   "year": 1738,
+   "months": "V",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 227,
+   "type": "O",
+   "year": 1739,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 228,
+   "type": "O",
+   "year": 1740,
+   "months": "I",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 234,
+   "type": "Z",
+   "year": 1735,
+   "months": "III",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1736,
+   "months": "IV",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1736,
+   "year_to": 1737,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 239,
+   "type": "Z",
+   "year": 1738,
+   "months": "VIII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 241,
+   "type": "Z",
+   "year": 1740,
+   "months": "II, III",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 243,
+   "type": "Z",
+   "year": 1741,
+   "months": "VII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 245,
+   "type": "Z",
+   "year": 1742,
+   "months": "V",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 247,
+   "type": "Z",
+   "year": 1742,
+   "months": "XII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "year": 1720,
+   "months": "XII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 251,
+   "type": "Z",
+   "year": 1721,
+   "months": "V",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 252,
+   "type": "Z",
+   "year": 1721,
+   "year_to": 1722,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 254,
+   "type": "Z",
+   "year": 1724,
+   "months": "III",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 255,
+   "type": "Z",
+   "year": 1725,
+   "months": "II, III",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 256,
+   "type": "Z",
+   "year": 1725,
+   "months": "V",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 257,
+   "type": "Z",
+   "year": 1726,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 258,
+   "type": "Z",
+   "year": 1727,
+   "months": "II, VIII, X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 259,
+   "type": "Z",
+   "year": 1728,
+   "months": "II",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 261,
+   "type": "Z",
+   "year": 1729,
+   "year_to": 1730,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 262,
+   "type": "Z",
+   "year": 1731,
+   "months": "I",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 263,
+   "type": "Z",
+   "year": 1731,
+   "year_to": 1732,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 264,
+   "type": "Z",
+   "year": 1732,
+   "year_to": 1733,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 265,
+   "type": "Z",
+   "year": 1733,
+   "months": "II, IV",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 269,
+   "type": "Z",
+   "year": 1686,
+   "months": "III–XI",
+   "page": "8–9",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 270,
+   "type": "Z",
+   "year": 1686,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 273,
+   "type": "Z",
+   "year": 1692,
+   "months": "IV",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 274,
+   "type": "Z",
+   "year": 1692,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 275,
+   "type": "Z",
+   "year": 1695,
+   "months": "II",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 277,
+   "type": "Z",
+   "year": 1697,
+   "months": "V",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 278,
+   "type": "Z",
+   "year": 1698,
+   "months": "III",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 280,
+   "type": "Z",
+   "year": 1702,
+   "months": "III",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 281,
+   "type": "Z",
+   "year": 1706,
+   "months": "III",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 282,
+   "type": "Z",
+   "year": 1706,
+   "year_to": 1707,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 283,
+   "type": "Z",
+   "year": 1708,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 284,
+   "type": "Z",
+   "year": 1709,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 285,
+   "type": "Z",
+   "year": 1711,
+   "year_to": 1712,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 286,
+   "type": "Z",
+   "year": 1713,
+   "months": "III, IV",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 287,
+   "type": "Z",
+   "year": 1715,
+   "months": "V, XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 288,
+   "type": "Z",
+   "year": 1716,
+   "months": "III",
+   "by": "Jenik5"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "2–167",
+   "type": "N",
+   "years": "1642–1742"
+  },
+  {
+   "scans": "170–231",
+   "type": "O",
+   "years": "1650–1742"
+  },
+  {
+   "scans": "232–292",
+   "type": "Z",
+   "years": "1667–1742"
+  }
+ ],
+ "notes": [
+  "Úmrtí (sn. 232–292) nejsou svázaná v časovém pořadí.",
+  "V úmrtích a křtech jsou vybledlá místa, část dnů je ve hřbetu knihy.",
+  "Měsíce a roky bodů jsou podle přečtených zápisů, na snímku mohou být i další."
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-24"
+  }
+ ]
+}

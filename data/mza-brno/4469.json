@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4469",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4469",
+ "signature": "Rejstřík N 1743–1784, kniha č. 1978",
+ "parish": "Troubsko",
+ "district": "Brno-venkov",
+ "places": [
+  "Troubsko",
+  "Bosonohy",
+  "Ostopovice",
+  "Popůvky"
+ ],
+ "place_codes": {
+  "Troubsko": 168718,
+  "Bosonohy": 411680,
+  "Ostopovice": 113395,
+  "Popůvky": 125873
+ },
+ "aliases": {
+  "Troubsko": [
+   "Strutz",
+   "Struz",
+   "Trautz"
+  ],
+  "Bosonohy": [
+   "Parfuß",
+   "Parfus",
+   "Barfuß"
+  ],
+  "Ostopovice": [
+   "Wostopowitz"
+  ]
+ },
+ "records": {
+  "iN": "1743–1784"
+ },
+ "scans": 36,
+ "points": [],
+ "sections": [
+  {
+   "scans": "2–36",
+   "type": "iN",
+   "years": "1743–1784"
+  }
+ ],
+ "notes": [
+  "Abecední rejstřík ke knize č. 1957, uvádí jméno, obec a stranu."
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-24"
+  }
+ ]
+}

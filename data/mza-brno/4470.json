@@ -1,0 +1,114 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4470",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4470",
+ "signature": "Rejstřík N, O, Z 1784–1864, kniha č. 1979",
+ "parish": "Troubsko",
+ "district": "Brno-venkov",
+ "places": [
+  "Troubsko",
+  "Bosonohy",
+  "Ostopovice",
+  "Popůvky"
+ ],
+ "place_codes": {
+  "Troubsko": 168718,
+  "Bosonohy": 411680,
+  "Ostopovice": 113395,
+  "Popůvky": 125873
+ },
+ "aliases": {
+  "Troubsko": [
+   "Strutz",
+   "Struz",
+   "Trautz"
+  ],
+  "Bosonohy": [
+   "Parfuß",
+   "Parfus",
+   "Barfuß"
+  ],
+  "Ostopovice": [
+   "Wostopowitz"
+  ]
+ },
+ "records": {
+  "iN": "1784–1864",
+  "iO": "1784–1864",
+  "iZ": "1784–1864"
+ },
+ "scans": 164,
+ "points": [
+  {
+   "scan": 12,
+   "type": "iO",
+   "letters": "D",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 44,
+   "type": "iN",
+   "letters": "A",
+   "note": "začátek rejstříku pokřtěných",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 68,
+   "type": "iN",
+   "letters": "K",
+   "note": "začátek písmene K vpravo",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 72,
+   "type": "iN",
+   "letters": "K",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 86,
+   "type": "iN",
+   "letters": "P",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 90,
+   "type": "iN",
+   "letters": "R",
+   "note": "začátek písmene R vpravo",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 106,
+   "type": "iZ",
+   "letters": "A",
+   "note": "začátek rejstříku zemřelých",
+   "by": "Jenik5"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "4–43",
+   "type": "iO"
+  },
+  {
+   "scans": "44–105",
+   "type": "iN"
+  },
+  {
+   "scans": "106–164",
+   "type": "iZ"
+  }
+ ],
+ "notes": [
+  "Společný rejstřík farnosti, odkazuje na obec, folio a pořadí zápisu."
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-24"
+  }
+ ]
+}

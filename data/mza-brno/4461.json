@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4461",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4461",
+ "signature": "N 1833–1868, kniha č. 1959",
+ "parish": "Troubsko",
+ "district": "Brno-venkov",
+ "places": [
+  "Bosonohy"
+ ],
+ "place_codes": {
+  "Bosonohy": 411680
+ },
+ "aliases": {
+  "Bosonohy": [
+   "Parfuß",
+   "Parfus",
+   "Barfuß"
+  ]
+ },
+ "records": {
+  "N": "1833–1868"
+ },
+ "scans": 119,
+ "language": "němčina",
+ "order": "chronological",
+ "index": {
+  "volume": "mza-brno/4470"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1841,
+   "months": "IX",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1846,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1853,
+   "months": "XII",
+   "by": "Jenik5"
+  }
+ ],
+ "notes": [
+  "Měsíce a roky bodů jsou podle přečtených zápisů, na snímku mohou být i další."
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-24"
+  }
+ ]
+}

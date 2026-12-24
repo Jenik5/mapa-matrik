@@ -1,0 +1,187 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4460",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4460",
+ "signature": "N 1784–1832, kniha č. 1958, sv. III",
+ "parish": "Troubsko",
+ "district": "Brno-venkov",
+ "places": [
+  "Troubsko",
+  "Bosonohy",
+  "Ostopovice",
+  "Popůvky"
+ ],
+ "place_codes": {
+  "Troubsko": 168718,
+  "Bosonohy": 411680,
+  "Ostopovice": 113395,
+  "Popůvky": 125873
+ },
+ "aliases": {
+  "Troubsko": [
+   "Strutz",
+   "Struz",
+   "Trautz"
+  ],
+  "Bosonohy": [
+   "Parfuß",
+   "Parfus",
+   "Barfuß"
+  ],
+  "Ostopovice": [
+   "Wostopowitz"
+  ]
+ },
+ "records": {
+  "N": "1784–1832"
+ },
+ "scans": 276,
+ "language": "němčina",
+ "order": "by_village",
+ "index": {
+  "volume": "mza-brno/4470"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1784,
+   "months": "IX",
+   "page": "fol. 5",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1784,
+   "months": "XI–XII",
+   "page": "fol. 7",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1788,
+   "months": "I",
+   "page": "fol. 21",
+   "place": "Troubsko",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1785,
+   "page": "fol. 3",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1786,
+   "months": "VIII",
+   "page": "fol. 5",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1787,
+   "months": "X",
+   "page": "fol. 10",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1789,
+   "months": "I",
+   "page": "fol. 15",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1789,
+   "months": "VII–X",
+   "page": "fol. 18–19",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1791,
+   "months": "VI–VII",
+   "page": "fol. 25",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1791,
+   "months": "X",
+   "page": "fol. 26",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1794,
+   "months": "XI",
+   "page": "fol. 35",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1794,
+   "months": "XII",
+   "page": "fol. 36",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1817,
+   "year_to": 1818,
+   "page": "fol. 92",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "2–84",
+   "type": "N",
+   "place": "Troubsko"
+  },
+  {
+   "scans": "85–166",
+   "type": "N",
+   "place": "Bosonohy",
+   "years": "1785–1832"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl s vlastním číslováním folií.",
+  "První folia oddílu Troubsko (rok 1784) obsahují zápisy ze všech obcí farnosti.",
+  "Po Bosonohách následují Ostopovice a Popůvky, začátky těch oddílů tu nejsou zmapované.",
+  "Měsíce a roky bodů jsou podle přečtených zápisů, na snímku mohou být i další."
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-24"
+  }
+ ]
+}

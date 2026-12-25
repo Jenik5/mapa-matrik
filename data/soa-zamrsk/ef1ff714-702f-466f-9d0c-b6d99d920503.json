@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ef1ff714-702f-466f-9d0c-b6d99d920503",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ef1ff714-702f-466f-9d0c-b6d99d920503",
+ "signature": "78-8080",
+ "parish": "Králíky",
+ "records": {
+  "Z": "1817–1859"
+ },
+ "scans": 79,
+ "places": [
+  "Horní Orlice"
+ ],
+ "place_codes": {
+  "Horní Orlice": 20796
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1843,
+   "months": "VII–XII",
+   "page": "54",
+   "place": "Horní Orlice",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

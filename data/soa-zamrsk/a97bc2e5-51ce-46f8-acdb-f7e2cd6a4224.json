@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a97bc2e5-51ce-46f8-acdb-f7e2cd6a4224",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a97bc2e5-51ce-46f8-acdb-f7e2cd6a4224",
+ "signature": "146-7",
+ "parish": "Slatina nad Zdobnicí",
+ "records": {
+  "Z": "1785–1835"
+ },
+ "places": [
+  "Slatina nad Zdobnicí"
+ ],
+ "place_codes": {
+  "Slatina nad Zdobnicí": 149772
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1798,
+   "year_to": 1799,
+   "months": "XI–V",
+   "page": "28",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1818,
+   "year_to": 1819,
+   "months": "XII–II",
+   "page": "65",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1819,
+   "months": "II–VII",
+   "page": "66",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1819,
+   "year_to": 1820,
+   "months": "XII–III",
+   "page": "68",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

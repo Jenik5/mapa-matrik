@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "037e421d-953d-4704-ae76-44d699bb8c69",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/037e421d-953d-4704-ae76-44d699bb8c69",
+ "signature": "R 16-2",
+ "parish": "Proseč",
+ "records": {
+  "N": "1813–1828"
+ },
+ "scans": 156,
+ "places": [
+  "Bor",
+  "Brdo",
+  "Budislav",
+  "Česká Rybná",
+  "Desná",
+  "Dolany",
+  "Dolní Újezd",
+  "Doly",
+  "Doubravice",
+  "Hluboká",
+  "Hněvětice",
+  "Horní Újezd",
+  "Jarošov",
+  "Javorník",
+  "Kamenné Sedliště",
+  "Kutřín",
+  "Leština",
+  "Lhota u Skutče",
+  "Martinice",
+  "Miřetín",
+  "Mladočov",
+  "Olšany",
+  "Paseky",
+  "Perálec",
+  "Podhořany",
+  "Podměstí",
+  "Proseč",
+  "Rabouň",
+  "Střítež",
+  "Vranice",
+  "Záboří",
+  "Zderaz",
+  "Zhoř"
+ ],
+ "place_codes": {
+  "Brdo": 30511,
+  "Budislav": 15440,
+  "Česká Rybná": 21661,
+  "Desná": 25631,
+  "Dolany": 410187,
+  "Dolní Újezd": 30295,
+  "Doly": 30520,
+  "Hluboká": 39551,
+  "Hněvětice": 40037,
+  "Horní Újezd": 44504,
+  "Jarošov": 57541,
+  "Javorník": 57860,
+  "Kutřín": 119211,
+  "Lhota u Skutče": 191698,
+  "Martinice": 92096,
+  "Miřetín": 95940,
+  "Mladočov": 126047,
+  "Paseky": 118176,
+  "Perálec": 119229,
+  "Podhořany": 102806,
+  "Podměstí": 133175,
+  "Proseč": 133183,
+  "Rabouň": 30538,
+  "Střítež": 39578,
+  "Záboří": 133191,
+  "Zderaz": 119237,
+  "Zhoř": 40045
+ },
+ "points": [
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1822,
+   "months": "IX–XI",
+   "page": "203–204",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

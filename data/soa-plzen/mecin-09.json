@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mecin-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/mecin-09",
+ "signature": "Měčín 09",
+ "parish": "Měčín",
+ "records": {
+  "N": "1758–1777",
+  "O": "1758–1777",
+  "Z": "1758–1777"
+ },
+ "scans": 267,
+ "places": [
+  "Bíluky",
+  "Černovec",
+  "Měčín",
+  "Nedanice",
+  "Radkovice",
+  "Skašov"
+ ],
+ "place_codes": {
+  "Bíluky": 92410,
+  "Měčín": 92444,
+  "Nedanice": 92452,
+  "Radkovice": 92495
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1760,
+   "months": "V–VII",
+   "page": "22–23",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1760,
+   "months": "IX–X",
+   "page": "26–27",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

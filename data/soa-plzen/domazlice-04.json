@@ -25,6 +25,22 @@
    "by": "gadamcz"
   },
   {
+   "scan": 65,
+   "type": "N",
+   "year": 1695,
+   "months": "II–III",
+   "page": "18–19",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1695,
+   "months": "III–V",
+   "page": "20–21",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 210,
    "type": "N",
    "year": 1719,
@@ -200,6 +216,10 @@
  "sources": [
   {
    "by": "gadamcz",
+   "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-25"
   }
  ]

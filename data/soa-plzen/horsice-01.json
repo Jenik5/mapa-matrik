@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "horsice-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/horsice-01",
+ "signature": "Horšice 01",
+ "parish": "Horšice",
+ "records": {
+  "N": "1744–1782",
+  "O": "1744–1782",
+  "Z": "1744–1782"
+ },
+ "places": [
+  "Dolce",
+  "Horšice",
+  "Radkovice",
+  "Týniště",
+  "Újezd",
+  "Zálesí"
+ ],
+ "place_codes": {
+  "Dolce": 44822,
+  "Horšice": 44831,
+  "Radkovice": 135950,
+  "Týniště": 44849,
+  "Újezd": 44857,
+  "Zálesí": 135968
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1758,
+   "months": "IV–XII",
+   "page": "78–79",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1758,
+   "year_to": 1759,
+   "months": "XII–IX",
+   "page": "80–81",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1759,
+   "year_to": 1760,
+   "months": "IX–IV",
+   "page": "82–83",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1760,
+   "months": "V–X",
+   "page": "84–85",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1760,
+   "year_to": 1761,
+   "months": "X–III",
+   "page": "86–87",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1761,
+   "months": "III–VIII",
+   "page": "88–89",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1761,
+   "year_to": 1762,
+   "months": "IX–VII",
+   "page": "90–91",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1762,
+   "year_to": 1763,
+   "months": "VIII–II",
+   "page": "92–93",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1763,
+   "months": "III–IX",
+   "page": "94–95",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1763,
+   "year_to": 1764,
+   "months": "X–II",
+   "page": "96–97",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

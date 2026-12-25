@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-03",
+ "signature": "Klatovy 03",
+ "parish": "Klatovy",
+ "records": {
+  "N": "1706–1730"
+ },
+ "scans": 255,
+ "places": [
+  "Bezděkov",
+  "Bolešiny",
+  "Boříkovy",
+  "Buková",
+  "Dehtín",
+  "Dolany",
+  "Hoštice",
+  "Kal",
+  "Klatovy",
+  "Kydliny",
+  "Lomec",
+  "Luby",
+  "Malá Víska",
+  "Malechov",
+  "Mochtín",
+  "Obytce",
+  "Ostřetice",
+  "Otín",
+  "Slavošovice",
+  "Sobětice",
+  "Tajanov",
+  "Točník",
+  "Tupadly",
+  "Vrhaveč"
+ ],
+ "place_codes": {
+  "Bolešiny": 7129,
+  "Boříkovy": 8222,
+  "Buková": 26328,
+  "Dehtín": 167649,
+  "Dolany": 28347,
+  "Hoštice": 98078,
+  "Kal": 65986,
+  "Kydliny": 78395,
+  "Lomec": 29491,
+  "Luby": 65978,
+  "Malá Víska": 186252,
+  "Malechov": 28355,
+  "Mochtín": 98094,
+  "Obytce": 108863,
+  "Ostřetice": 7137,
+  "Otín": 167657,
+  "Slavošovice": 7145,
+  "Sobětice": 65951,
+  "Točník": 167673,
+  "Tupadly": 171522,
+  "Vrhaveč": 186287
+ },
+ "points": [
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1724,
+   "months": "X–XII",
+   "page": "350–351",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1726,
+   "months": "I–II",
+   "page": "368–369",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1727,
+   "months": "III–IV",
+   "page": "390–391",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

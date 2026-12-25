@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "janovice-nad-uhlavou-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/janovice-nad-uhlavou-05",
+ "signature": "Janovice nad Úhlavou 05",
+ "parish": "Janovice nad Úhlavou",
+ "records": {
+  "Z": "1784–1793"
+ },
+ "places": [
+  "Dolní Lhota",
+  "Hvízdalka",
+  "Janovice",
+  "Petrovice nad Úhlavou",
+  "Rohozno",
+  "Soustov",
+  "Spůle",
+  "Veselí"
+ ],
+ "place_codes": {
+  "Dolní Lhota": 29483,
+  "Hvízdalka": 57126,
+  "Janovice": 26549,
+  "Petrovice nad Úhlavou": 17094,
+  "Rohozno": 57169,
+  "Soustov": 26361,
+  "Spůle": 57177,
+  "Veselí": 57185
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1784,
+   "months": "V–VII",
+   "page": "1",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1786,
+   "months": "II–I",
+   "page": "4–5",
+   "place": "Janovice",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blizejov-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/blizejov-03",
+ "signature": "Blížejov 03",
+ "parish": "Blížejov",
+ "records": {
+  "N": "1734–1771",
+  "O": "1734–1771",
+  "Z": "1734–1771"
+ },
+ "scans": 271,
+ "places": [
+  "Blížejov",
+  "Chotiměř",
+  "Lazce",
+  "Malonice",
+  "Mimov",
+  "Močerady",
+  "Mrchojedy",
+  "Nahošice",
+  "Nové Dvory",
+  "Osvračín",
+  "Přívozec",
+  "Výrov"
+ ],
+ "place_codes": {
+  "Blížejov": 5622,
+  "Chotiměř": 5649,
+  "Lazce": 44911,
+  "Malonice": 87866,
+  "Mimov": 116386,
+  "Močerady": 97675,
+  "Mrchojedy": 170089,
+  "Nahošice": 94510,
+  "Nové Dvory": 97683,
+  "Osvračín": 116394,
+  "Přívozec": 5657,
+  "Výrov": 94528
+ },
+ "points": [
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1744,
+   "months": "IX–XI",
+   "page": "fol. 38",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1744,
+   "months": "XI–XII",
+   "page": "fol. 39",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1745,
+   "months": "I–III",
+   "page": "fol. 40",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1745,
+   "months": "IV–VIII",
+   "page": "fol. 41",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1745,
+   "months": "VIII–XI",
+   "page": "fol. 42",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1745,
+   "year_to": 1746,
+   "months": "XI–III",
+   "page": "fol. 43",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1746,
+   "months": "III–VII",
+   "page": "fol. 44",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1746,
+   "months": "VIII–XI",
+   "page": "fol. 45",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1746,
+   "year_to": 1747,
+   "months": "XII–III",
+   "page": "fol. 46",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

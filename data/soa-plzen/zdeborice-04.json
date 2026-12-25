@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zdeborice-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/zdeborice-04",
+ "signature": "Zdebořice 04",
+ "parish": "Zdebořice",
+ "records": {
+  "Z": "1778–1784",
+  "iZ": "1760–1933"
+ },
+ "scans": 104,
+ "places": [
+  "Bystré",
+  "Číhaň",
+  "Kocourov",
+  "Křížovice",
+  "Lhůta",
+  "Zdebořice"
+ ],
+ "place_codes": {
+  "Bystré": 67601,
+  "Číhaň": 23574,
+  "Kocourov": 67610,
+  "Křížovice": 23582,
+  "Lhůta": 67628,
+  "Zdebořice": 23612
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1778,
+   "year_to": 1779,
+   "months": "IX–I",
+   "page": "4–5",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1780,
+   "months": "VII–XII",
+   "page": "12–13",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1781,
+   "year_to": 1782,
+   "months": "XI–IV",
+   "page": "20–21",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1783,
+   "months": "VII–XI",
+   "page": "28–29",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

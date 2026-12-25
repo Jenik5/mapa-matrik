@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "28ffee55-b62f-4998-8adf-6b59c93313d4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/28ffee55-b62f-4998-8adf-6b59c93313d4",
+ "signature": "1426",
+ "parish": "Kunětice",
+ "records": {
+  "O": "1785–1821"
+ },
+ "scans": 64,
+ "places": [
+  "Kunětice",
+  "Němčice",
+  "Srch",
+  "Staré Hradiště",
+  "Nové Hradiště",
+  "Brozany",
+  "Ráby",
+  "Dolní Ráby"
+ ],
+ "place_codes": {
+  "Kunětice": 137171,
+  "Němčice": 137189,
+  "Srch": 153079,
+  "Staré Hradiště": 154369,
+  "Brozany": 154342,
+  "Ráby": 137197
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1789,
+   "months": "VIII–VI",
+   "page": "fol. 44",
+   "place": "Nové Hradiště",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1790,
+   "year_to": 1792,
+   "months": "X–V",
+   "page": "fol. 45",
+   "place": "Nové Hradiště",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1793,
+   "year_to": 1795,
+   "months": "X–V",
+   "page": "fol. 46",
+   "place": "Nové Hradiště",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1797,
+   "year_to": 1801,
+   "months": "I–XI",
+   "page": "fol. 47",
+   "place": "Nové Hradiště",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1802,
+   "year_to": 1804,
+   "months": "II–XI",
+   "page": "fol. 48",
+   "place": "Nové Hradiště",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1805,
+   "year_to": 1806,
+   "months": "V–V",
+   "page": "fol. 75",
+   "place": "Nové Hradiště",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1811,
+   "year_to": 1815,
+   "months": "V–II",
+   "page": "fol. 77",
+   "place": "Nové Hradiště",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

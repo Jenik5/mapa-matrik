@@ -1,0 +1,161 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "prestice-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/prestice-11",
+ "signature": "Přeštice 11",
+ "parish": "Přeštice",
+ "records": {
+  "N": "1785–1799",
+  "O": "1786–1799",
+  "Z": "1785–1799"
+ },
+ "places": [
+  "Příchovice"
+ ],
+ "place_codes": {
+  "Příchovice": 135941
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1786,
+   "months": "II–XI",
+   "page": "1",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1787,
+   "year_to": 1789,
+   "months": "I–I",
+   "page": "2–3",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1789,
+   "year_to": 1790,
+   "months": "II–I",
+   "page": "4–5",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1786,
+   "year_to": 1787,
+   "months": "II–II",
+   "page": "4–5",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1787,
+   "months": "II–X",
+   "page": "6–7",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1788,
+   "months": "XI–VI",
+   "page": "8–9",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1788,
+   "months": "VI–XII",
+   "page": "10–11",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1789,
+   "months": "I–VIII",
+   "page": "12–13",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1790,
+   "months": "I–VI",
+   "page": "14–15",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1790,
+   "months": "VII–X",
+   "page": "16–17",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1791,
+   "months": "XI–II",
+   "page": "18–19",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1791,
+   "months": "III–IX",
+   "page": "20–21",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1791,
+   "year_to": 1792,
+   "months": "X–VI",
+   "page": "22–23",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1792,
+   "year_to": 1793,
+   "months": "II–III",
+   "page": "8–9",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "89826e0f-2879-4151-83ca-b3e3973a66be",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/89826e0f-2879-4151-83ca-b3e3973a66be",
+ "signature": "1531",
+ "parish": "Pardubice",
+ "records": {
+  "Z": "1835–1850"
+ },
+ "scans": 99,
+ "places": [
+  "Pardubice - město",
+  "Zelené Předměstí",
+  "Bílé Předměstí"
+ ],
+ "place_codes": {
+  "Zelené Předměstí": 490351,
+  "Bílé Předměstí": 490334
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1840,
+   "months": "IV–VIII",
+   "page": "25–26",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

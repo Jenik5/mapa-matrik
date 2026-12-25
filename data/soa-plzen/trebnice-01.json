@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "trebnice-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/trebnice-01",
+ "signature": "Třebnice 01",
+ "parish": "Třebnice",
+ "records": {
+  "N": "1750–1793"
+ },
+ "scans": 129,
+ "places": [
+  "Bozdíš",
+  "Chrastavice",
+  "Jeníkovice",
+  "Luženice",
+  "Luženičky",
+  "Milavče",
+  "Němčice",
+  "Třebnice"
+ ],
+ "place_codes": {
+  "Bozdíš": 170062,
+  "Chrastavice": 53902,
+  "Jeníkovice": 170071,
+  "Luženice": 89303,
+  "Luženičky": 89311,
+  "Milavče": 94501,
+  "Němčice": 170097,
+  "Třebnice": 170101
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1750,
+   "months": "VIII–X",
+   "page": "1",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1751,
+   "year_to": 1752,
+   "months": "VII–V",
+   "page": "4–5",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1753,
+   "year_to": 1754,
+   "months": "IV–I",
+   "page": "8–9",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1754,
+   "months": "II–XI",
+   "page": "10–11",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1754,
+   "year_to": 1755,
+   "months": "XII–VIII",
+   "page": "12–13",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

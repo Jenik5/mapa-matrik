@@ -1,0 +1,125 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "87f99d49-b647-43a9-a31b-56a5e81f9c62",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/87f99d49-b647-43a9-a31b-56a5e81f9c62",
+ "signature": "148-15",
+ "parish": "Smidary",
+ "records": {
+  "Z": "1784–1820"
+ },
+ "scans": 242,
+ "places": [
+  "Smidary",
+  "Chotělice",
+  "Červeněves",
+  "Loučná Hora",
+  "Smidarská Lhota",
+  "Křičov",
+  "Skřivany",
+  "Starý Bydžov",
+  "Vinary",
+  "Stihňov",
+  "Stará Skřeneř"
+ ],
+ "place_codes": {
+  "Smidary": 150941,
+  "Chotělice": 53023,
+  "Červeněves": 150916,
+  "Loučná Hora": 150932,
+  "Smidarská Lhota": 182176,
+  "Křičov": 150924,
+  "Skřivany": 148962,
+  "Starý Bydžov": 154946,
+  "Vinary": 182184,
+  "Stará Skřeneř": 154938
+ },
+ "points": [
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1804,
+   "year_to": 1806,
+   "months": "VIII–II",
+   "page": "102–103",
+   "place": "Chotělice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1806,
+   "months": "II–VII",
+   "page": "104–105",
+   "place": "Chotělice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1806,
+   "year_to": 1808,
+   "months": "VIII–V",
+   "page": "106–107",
+   "place": "Chotělice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1808,
+   "year_to": 1810,
+   "months": "VII–III",
+   "page": "108–109",
+   "place": "Chotělice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1811,
+   "year_to": 1812,
+   "months": "VIII–IX",
+   "page": "112–113",
+   "place": "Chotělice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1812,
+   "year_to": 1813,
+   "months": "X–VI",
+   "page": "114–115",
+   "place": "Chotělice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1813,
+   "year_to": 1815,
+   "months": "VIII–I",
+   "page": "116–117",
+   "place": "Chotělice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1815,
+   "year_to": 1816,
+   "months": "I–V",
+   "page": "118–119",
+   "place": "Chotělice",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

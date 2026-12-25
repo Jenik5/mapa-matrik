@@ -1,0 +1,152 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "horsovsky-tyn-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/horsovsky-tyn-03",
+ "signature": "Horšovský Týn 03",
+ "parish": "Horšovský Týn",
+ "records": {
+  "N": "1654–1699",
+  "O": "1651–1698",
+  "Z": "1651–1671"
+ },
+ "scans": 222,
+ "places": [
+  "Blížejov",
+  "Bozdíš",
+  "Horšovský Týn",
+  "Chotiměř",
+  "Chrastavice",
+  "Jeníkovice",
+  "Malonice",
+  "Milavče",
+  "Přívozec",
+  "Semošice",
+  "Svatá Anna",
+  "Třebnice",
+  "Valdorf"
+ ],
+ "place_codes": {
+  "Blížejov": 5622,
+  "Bozdíš": 170062,
+  "Chotiměř": 5649,
+  "Chrastavice": 53902,
+  "Jeníkovice": 170071,
+  "Malonice": 87866,
+  "Milavče": 94501,
+  "Přívozec": 5657,
+  "Semošice": 75914,
+  "Svatá Anna": 405370,
+  "Třebnice": 170101,
+  "Valdorf": 308749
+ },
+ "points": [
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1659,
+   "year_to": 1660,
+   "months": "I–III",
+   "page": "172–173",
+   "place": "Třebnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1660,
+   "year_to": 1661,
+   "months": "V–III",
+   "page": "174–175",
+   "place": "Třebnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1658,
+   "year_to": 1659,
+   "months": "XII–III",
+   "page": "262–263",
+   "place": "Milavče",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1659,
+   "year_to": 1661,
+   "months": "III–VII",
+   "page": "264–265",
+   "place": "Milavče",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1659,
+   "year_to": 1661,
+   "months": "III–I",
+   "page": "340–341",
+   "place": "Semošice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1696,
+   "year_to": 1697,
+   "months": "VIII–III",
+   "page": "360–361",
+   "place": "Milavče",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1697,
+   "year_to": 1698,
+   "months": "III–X",
+   "page": "362–363",
+   "place": "Milavče",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1698,
+   "year_to": 1699,
+   "months": "X–V",
+   "page": "364–365",
+   "place": "Milavče",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1696,
+   "year_to": 1697,
+   "months": "VIII–II",
+   "page": "382–383",
+   "place": "Semošice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 213,
+   "type": "O",
+   "year": 1696,
+   "year_to": 1697,
+   "months": "VII–XI",
+   "page": "528–529",
+   "place": "Milavče",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

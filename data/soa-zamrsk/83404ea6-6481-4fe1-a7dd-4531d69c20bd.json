@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "83404ea6-6481-4fe1-a7dd-4531d69c20bd",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/83404ea6-6481-4fe1-a7dd-4531d69c20bd",
+ "signature": "87-16",
+ "parish": "Libáň",
+ "records": {
+  "Z": "1785–1792"
+ },
+ "scans": 58,
+ "places": [
+  "Kozodírky",
+  "Křešice",
+  "Libáň",
+  "Milkovice",
+  "Nový Dvůr",
+  "Psinice",
+  "Sedliště",
+  "Staré Hrady",
+  "Záhuby",
+  "Zelenecká Lhota",
+  "Zliv"
+ ],
+ "place_codes": {
+  "Kozodírky": 81663,
+  "Křešice": 136441,
+  "Libáň": 81671,
+  "Psinice": 136450,
+  "Sedliště": 154377,
+  "Staré Hrady": 154385,
+  "Záhuby": 95028,
+  "Zelenecká Lhota": 95036,
+  "Zliv": 193283
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1785,
+   "months": "I–V",
+   "page": "1",
+   "place": "Sedliště",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1785,
+   "months": "III–VII",
+   "page": "1",
+   "place": "Zelenecká Lhota",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1787,
+   "months": "I–III",
+   "page": "2–3",
+   "place": "Zelenecká Lhota",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1787,
+   "months": "III–X",
+   "page": "4–5",
+   "place": "Zelenecká Lhota",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1787,
+   "year_to": 1788,
+   "months": "XII–VIII",
+   "page": "6–7",
+   "place": "Zelenecká Lhota",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "strasin-21",
+ "url": "https://www.portafontium.eu/register/soap-pn/strasin-21",
+ "signature": "Strašín 21",
+ "parish": "Strašín",
+ "records": {
+  "N": "1878–1901"
+ },
+ "scans": 214,
+ "places": [
+  "Nezdice na Šumavě"
+ ],
+ "place_codes": {
+  "Nezdice na Šumavě": 104426
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1879,
+   "months": "I–II",
+   "page": "13–14",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1879,
+   "months": "II–III",
+   "page": "15–16",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1879,
+   "months": "III–IV",
+   "page": "17–18",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1879,
+   "months": "IV–V",
+   "page": "19–20",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1879,
+   "months": "V–VII",
+   "page": "21–22",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1879,
+   "months": "VII–IX",
+   "page": "23–24",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1879,
+   "months": "IX–X",
+   "page": "25–26",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1879,
+   "months": "X–XI",
+   "page": "27–28",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1879,
+   "year_to": 1880,
+   "months": "XI–I",
+   "page": "29–30",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1880,
+   "months": "II–IV",
+   "page": "31–32",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1881,
+   "months": "IV–VI",
+   "page": "53–54",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1895,
+   "months": "XI–XII",
+   "page": "313–314",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "meclov-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/meclov-04",
+ "signature": "Meclov 04",
+ "parish": "Meclov",
+ "records": {
+  "O": "1724–1802"
+ },
+ "scans": 75,
+ "places": [
+  "Březí",
+  "Mašovice",
+  "Meclov",
+  "Mračnice",
+  "Nový Kramolín",
+  "Ohnišťovice",
+  "Otov",
+  "Pařezov",
+  "Poběžovice",
+  "Sedlec",
+  "Srby",
+  "Vlkanov"
+ ],
+ "place_codes": {
+  "Březí": 92355,
+  "Mašovice": 92363,
+  "Meclov": 92371,
+  "Mračnice": 92380,
+  "Nový Kramolín": 107743,
+  "Ohnišťovice": 107760,
+  "Otov": 107778,
+  "Poběžovice": 122866,
+  "Sedlec": 122874,
+  "Srby": 153036,
+  "Vlkanov": 107794
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1725,
+   "year_to": 1727,
+   "months": "XI–VI",
+   "page": "fol. 2v–3",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1727,
+   "year_to": 1728,
+   "months": "VI–XI",
+   "page": "fol. 3v–4",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1732,
+   "year_to": 1733,
+   "months": "VI–IV",
+   "page": "fol. 7v–8",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1733,
+   "year_to": 1734,
+   "months": "VII–VI",
+   "page": "fol. 8v–9",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1734,
+   "year_to": 1735,
+   "months": "VII–XI",
+   "page": "fol. 9v–10",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1736,
+   "year_to": 1737,
+   "months": "I–VII",
+   "page": "fol. 10v–11",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1737,
+   "year_to": 1738,
+   "months": "VIII–V",
+   "page": "fol. 11v–12",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1738,
+   "year_to": 1739,
+   "months": "V–IV",
+   "page": "fol. 12v–13",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1739,
+   "year_to": 1740,
+   "months": "V–XI",
+   "page": "fol. 13v–14",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1740,
+   "year_to": 1742,
+   "months": "XI–IX",
+   "page": "fol. 14v–15",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1742,
+   "year_to": 1743,
+   "months": "XI–VI",
+   "page": "fol. 15v–16",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1743,
+   "year_to": 1744,
+   "months": "VII–XI",
+   "page": "fol. 16v–17",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1761,
+   "year_to": 1762,
+   "months": "XI–VI",
+   "page": "fol. 30v–31",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1762,
+   "year_to": 1763,
+   "months": "VIII–X",
+   "page": "fol. 31v–32",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1763,
+   "year_to": 1764,
+   "months": "X–VIII",
+   "page": "fol. 32v–33",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1765,
+   "year_to": 1766,
+   "months": "XI–VIII",
+   "page": "fol. 34v–35",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1766,
+   "year_to": 1767,
+   "months": "X–III",
+   "page": "fol. 35v–36",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1767,
+   "year_to": 1768,
+   "months": "VI–V",
+   "page": "fol. 36v–37",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1768,
+   "months": "VI–X",
+   "page": "fol. 37v–38",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1768,
+   "year_to": 1769,
+   "months": "XI–I",
+   "page": "fol. 38v–39",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1769,
+   "months": "I–X",
+   "page": "fol. 39v–40",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1769,
+   "year_to": 1770,
+   "months": "XI–VII",
+   "page": "fol. 40v–41",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1772,
+   "months": "II–XI",
+   "page": "fol. 42v–43",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1772,
+   "year_to": 1773,
+   "months": "XI–V",
+   "page": "fol. 43v–44",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1773,
+   "months": "VII–XI",
+   "page": "fol. 44v–45",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1774,
+   "months": "II–XI",
+   "page": "fol. 45v–46",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1775,
+   "year_to": 1776,
+   "months": "I–X",
+   "page": "fol. 46v–47",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1776,
+   "year_to": 1778,
+   "months": "XI–II",
+   "page": "fol. 47v–48",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1778,
+   "year_to": 1780,
+   "months": "IX–I",
+   "page": "fol. 48v–49",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "trhanov-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/trhanov-01",
+ "signature": "Trhanov 01",
+ "parish": "Trhanov",
+ "records": {
+  "N": "1787–1811"
+ },
+ "places": [
+  "Chodov",
+  "Pec",
+  "Trhanov",
+  "Újezd"
+ ],
+ "place_codes": {
+  "Chodov": 52132,
+  "Pec": 118621,
+  "Trhanov": 168068,
+  "Újezd": 173622
+ },
+ "points": [
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1791,
+   "months": "VIII–X",
+   "page": "20–21",
+   "place": "Chodov",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1794,
+   "months": "VII–XI",
+   "page": "38–39",
+   "place": "Chodov",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1801,
+   "months": "VI–XI",
+   "page": "74–75",
+   "place": "Chodov",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3023b35c-ba80-4ed3-84af-5e2eb823fba3",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3023b35c-ba80-4ed3-84af-5e2eb823fba3",
+ "signature": "O2-2219",
+ "parish": "Červená Voda",
+ "records": {
+  "N": "1774–1812"
+ },
+ "scans": 449,
+ "places": [
+  "Bílá Voda",
+  "Březná",
+  "Červená Voda",
+  "Mlýnice",
+  "Mlýnický Dvůr",
+  "Moravský Karlov",
+  "Šanov"
+ ],
+ "place_codes": {
+  "Bílá Voda": 20753,
+  "Červená Voda": 20761,
+  "Mlýnice": 20800,
+  "Mlýnický Dvůr": 20818,
+  "Moravský Karlov": 20826,
+  "Šanov": 20834
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1774,
+   "months": "VII–VIII",
+   "page": "14–15",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1775,
+   "months": "X–XI",
+   "page": "40–41",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1775,
+   "months": "XI–XII",
+   "page": "42–43",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1776,
+   "months": "I–II",
+   "page": "44–45",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1776,
+   "months": "II–III",
+   "page": "46–47",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1776,
+   "months": "VII–VIII",
+   "page": "54–55",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1777,
+   "months": "XI–XII",
+   "page": "86–87",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1777,
+   "months": "XII",
+   "page": "88–89",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1778,
+   "months": "I",
+   "page": "90–91",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1778,
+   "months": "II–III",
+   "page": "94–95",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1778,
+   "months": "III–IV",
+   "page": "96–97",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1779,
+   "months": "XII",
+   "page": "144–145",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1780,
+   "months": "I",
+   "page": "146–147",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1780,
+   "months": "I–II",
+   "page": "148–149",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1780,
+   "months": "II",
+   "page": "150–151",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1780,
+   "months": "V",
+   "page": "158–159",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1780,
+   "months": "V–VI",
+   "page": "160–161",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1785,
+   "months": "IX–X",
+   "page": "293",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1787,
+   "months": "V–VI",
+   "page": "321",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

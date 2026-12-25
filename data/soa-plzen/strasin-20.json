@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "strasin-20",
+ "url": "https://www.portafontium.eu/register/soap-pn/strasin-20",
+ "signature": "Strašín 20",
+ "parish": "Strašín",
+ "records": {
+  "N": "1855–1877"
+ },
+ "scans": 214,
+ "places": [
+  "Nezdice na Šumavě"
+ ],
+ "place_codes": {
+  "Nezdice na Šumavě": 104426
+ },
+ "points": [
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1877,
+   "months": "VIII",
+   "page": "372–373",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

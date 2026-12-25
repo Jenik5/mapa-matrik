@@ -1,0 +1,151 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "horsovsky-tyn-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/horsovsky-tyn-07",
+ "signature": "Horšovský Týn 07",
+ "parish": "Horšovský Týn",
+ "records": {
+  "N": "1739–1770",
+  "iN": "1739–1770",
+  "O": "1739–1770",
+  "Z": "1739–1770"
+ },
+ "places": [
+  "Borovice",
+  "Bozdíš",
+  "Dolní Metelsko",
+  "Horšov",
+  "Horšovský Týn",
+  "Jeníkovice",
+  "Kocourov",
+  "Milavče",
+  "Němčice",
+  "Podražnice",
+  "Polžice",
+  "Semošice",
+  "Srby",
+  "Třebnice"
+ ],
+ "place_codes": {
+  "Borovice": 147320,
+  "Bozdíš": 170062,
+  "Dolní Metelsko": 44938,
+  "Horšov": 44962,
+  "Jeníkovice": 170071,
+  "Kocourov": 44946,
+  "Milavče": 94501,
+  "Němčice": 170097,
+  "Podražnice": 44954,
+  "Polžice": 153010,
+  "Semošice": 75914,
+  "Srby": 153036,
+  "Třebnice": 170101
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1741,
+   "months": "VIII–XI",
+   "page": "22–23",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1746,
+   "months": "XI–XII",
+   "page": "82–83",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1748,
+   "months": "XI",
+   "page": "108–109",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1749,
+   "months": "III–IV",
+   "page": "114–115",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1749,
+   "months": "IV",
+   "page": "116–117",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1749,
+   "months": "IV–VI",
+   "page": "118–119",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1749,
+   "months": "VI–VII",
+   "page": "120–121",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1749,
+   "months": "VII–IX",
+   "page": "122–123",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1749,
+   "months": "IX–X",
+   "page": "124–125",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1749,
+   "months": "X–XII",
+   "page": "126–127",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1749,
+   "year_to": 1750,
+   "months": "XII–I",
+   "page": "128–129",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1750,
+   "months": "II–IV",
+   "page": "130–131",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

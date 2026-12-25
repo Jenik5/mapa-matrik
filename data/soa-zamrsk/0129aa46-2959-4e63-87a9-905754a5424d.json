@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0129aa46-2959-4e63-87a9-905754a5424d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0129aa46-2959-4e63-87a9-905754a5424d",
+ "signature": "5036",
+ "parish": "Markvartice",
+ "records": {
+  "Z": "1745–1784"
+ },
+ "scans": 68,
+ "places": [
+  "Hřmenín",
+  "Leština",
+  "Markvartice",
+  "Mrkvojedy",
+  "Netolice",
+  "Příchvoj",
+  "Rakov",
+  "Skuřina",
+  "Spařence",
+  "Zajakury"
+ ],
+ "place_codes": {
+  "Hřmenín": 49182,
+  "Leština": 91791,
+  "Markvartice": 91804,
+  "Mrkvojedy": 91812,
+  "Netolice": 91821,
+  "Příchvoj": 91839,
+  "Rakov": 91847,
+  "Skuřina": 91855,
+  "Spařence": 91863,
+  "Zajakury": 152137
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1755,
+   "year_to": 1756,
+   "months": "X–XII",
+   "page": "30–31",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1757,
+   "year_to": 1758,
+   "months": "XII–VII",
+   "page": "34–35",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1758,
+   "year_to": 1759,
+   "months": "VIII–X",
+   "page": "36–37",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1759,
+   "year_to": 1761,
+   "months": "X–II",
+   "page": "38–39",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1761,
+   "year_to": 1762,
+   "months": "II–I",
+   "page": "40–41",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1762,
+   "months": "I–VI",
+   "page": "42–43",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

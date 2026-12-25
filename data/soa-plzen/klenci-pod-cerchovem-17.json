@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klenci-pod-cerchovem-17",
+ "url": "https://www.portafontium.eu/register/soap-pn/klenci-pod-cerchovem-17",
+ "signature": "Klenčí pod Čerchovem 17",
+ "parish": "Klenčí pod Čerchovem",
+ "records": {
+  "Z": "1829–1840"
+ },
+ "scans": 129,
+ "places": [
+  "Draženov",
+  "Klenčí pod Čerchovem",
+  "Mlýnec",
+  "Postřekov",
+  "Ždánov"
+ ],
+ "place_codes": {
+  "Draženov": 32115,
+  "Klenčí pod Čerchovem": 66061,
+  "Mlýnec": 126152,
+  "Postřekov": 126161,
+  "Ždánov": 194999
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1830,
+   "months": "II–III",
+   "page": "fol. 4",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1830,
+   "months": "III–VI",
+   "page": "fol. 5",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1830,
+   "months": "VII–VIII",
+   "page": "fol. 6",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1831,
+   "months": "VI–IX",
+   "page": "fol. 14",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1831,
+   "months": "IX–X",
+   "page": "fol. 15",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1831,
+   "months": "XI–XII",
+   "page": "fol. 17",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1832,
+   "months": "X",
+   "page": "fol. 24",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

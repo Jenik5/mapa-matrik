@@ -14,12 +14,37 @@
   "Úlíkov",
   "Zahořany"
  ],
+ "place_codes": {
+  "Hříchovice": 49034,
+  "Oprechtice": 112020,
+  "Sedlice": 146901,
+  "Stanětice": 153508,
+  "Úlíkov": 172561,
+  "Zahořany": 189928
+ },
  "records": {
   "N": "1759–1781",
   "O": "1759–1781",
   "Z": "1759–1781"
  },
  "points": [
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1772,
+   "year_to": 1773,
+   "months": "V–I",
+   "page": "68–69",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1773,
+   "months": "II–VIII",
+   "page": "70–71",
+   "by": "HonzinaThor"
+  },
   {
    "scan": 89,
    "type": "Z",
@@ -38,6 +63,10 @@
  "sources": [
   {
    "by": "gadamcz",
+   "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-25"
   }
  ]

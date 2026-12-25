@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-20",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-20",
+ "signature": "Sušice 20",
+ "parish": "Sušice",
+ "records": {
+  "N": "1786–1869",
+  "O": "1786–1889",
+  "Z": "1786–1895"
+ },
+ "scans": 229,
+ "places": [
+  "Stráž",
+  "Volšovy"
+ ],
+ "place_codes": {
+  "Stráž": 406180,
+  "Volšovy": 159743
+ },
+ "points": [
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1843,
+   "year_to": 1844,
+   "months": "X–X",
+   "page": "fol. 102",
+   "place": "Volšovy",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

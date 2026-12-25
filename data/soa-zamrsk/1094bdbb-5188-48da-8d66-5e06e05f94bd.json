@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1094bdbb-5188-48da-8d66-5e06e05f94bd",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1094bdbb-5188-48da-8d66-5e06e05f94bd",
+ "signature": "5017",
+ "parish": "Loukov",
+ "records": {
+  "N": "1755–1784",
+  "O": "1755–1784",
+  "Z": "1755–1784"
+ },
+ "scans": 238,
+ "places": [
+  "Dolní Sytová",
+  "Háje nad Jizerou",
+  "Loukov",
+  "Rybnice"
+ ],
+ "place_codes": {
+  "Dolní Sytová": 36617,
+  "Háje nad Jizerou": 36625,
+  "Loukov": 36633,
+  "Rybnice": 36641
+ },
+ "points": [
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1774,
+   "months": "VIII–IX",
+   "page": "33",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 156,
+   "type": "O",
+   "year": 1777,
+   "months": "XI",
+   "page": "fol. 39",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "milavce-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/milavce-02",
+ "signature": "Milavče 02",
+ "parish": "Milavče",
+ "records": {
+  "N": "1784–1830",
+  "O": "1784–1858",
+  "Z": "1784–1852"
+ },
+ "scans": 123,
+ "places": [
+  "Radonice"
+ ],
+ "place_codes": {
+  "Radonice": 138258
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1785,
+   "year_to": 1786,
+   "months": "IV–IX",
+   "page": "2–3",
+   "place": "Radonice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1786,
+   "year_to": 1788,
+   "months": "X–VII",
+   "page": "4–5",
+   "place": "Radonice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1788,
+   "year_to": 1789,
+   "months": "VIII–IX",
+   "page": "6–7",
+   "place": "Radonice",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

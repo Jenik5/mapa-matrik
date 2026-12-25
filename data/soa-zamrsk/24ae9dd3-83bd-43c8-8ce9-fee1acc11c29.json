@@ -1,0 +1,265 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "24ae9dd3-83bd-43c8-8ce9-fee1acc11c29",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/24ae9dd3-83bd-43c8-8ce9-fee1acc11c29",
+ "signature": "5037",
+ "parish": "Markvartice",
+ "records": {
+  "Z": "1784–1859"
+ },
+ "scans": 279,
+ "places": [
+  "Markvartice",
+  "Příchvoj",
+  "Rakov",
+  "Hřmenín",
+  "Skuřina",
+  "Mrkvojedy",
+  "Zajakury",
+  "Netolice",
+  "Leština",
+  "Spařence"
+ ],
+ "place_codes": {
+  "Markvartice": 91804,
+  "Příchvoj": 91839,
+  "Rakov": 91847,
+  "Hřmenín": 49182,
+  "Skuřina": 91855,
+  "Mrkvojedy": 91812,
+  "Zajakury": 152137,
+  "Netolice": 91821,
+  "Leština": 91791,
+  "Spařence": 91863
+ },
+ "points": [
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1789,
+   "months": "I–II",
+   "page": "144",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1789,
+   "year_to": 1791,
+   "months": "II–III",
+   "page": "145",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1799,
+   "year_to": 1800,
+   "months": "I–V",
+   "page": "149",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1800,
+   "year_to": 1801,
+   "months": "V–VI",
+   "page": "150",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1801,
+   "year_to": 1803,
+   "months": "VI–XI",
+   "page": "151",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1803,
+   "year_to": 1806,
+   "months": "XII–II",
+   "page": "152",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1806,
+   "year_to": 1807,
+   "months": "II–IV",
+   "page": "153",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1807,
+   "year_to": 1810,
+   "months": "IV–V",
+   "page": "154",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1810,
+   "year_to": 1812,
+   "months": "V–II",
+   "page": "155",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1812,
+   "year_to": 1814,
+   "months": "II–XII",
+   "page": "156",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1815,
+   "year_to": 1816,
+   "months": "I–III",
+   "page": "157",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1816,
+   "year_to": 1818,
+   "months": "III–VI",
+   "page": "158",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1818,
+   "year_to": 1821,
+   "months": "XII–II",
+   "page": "159",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1821,
+   "year_to": 1824,
+   "months": "IX–V",
+   "page": "160",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1824,
+   "year_to": 1827,
+   "months": "VIII–VII",
+   "page": "161",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1827,
+   "year_to": 1829,
+   "months": "VIII–XII",
+   "page": "162",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1830,
+   "year_to": 1831,
+   "months": "I–VII",
+   "page": "163",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1831,
+   "year_to": 1833,
+   "months": "VII–I",
+   "page": "164",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1833,
+   "year_to": 1834,
+   "months": "I–X",
+   "page": "165",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1835,
+   "year_to": 1837,
+   "months": "II–II",
+   "page": "166",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1837,
+   "year_to": 1839,
+   "months": "II–I",
+   "page": "167",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1839,
+   "year_to": 1840,
+   "months": "II–III",
+   "page": "168",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

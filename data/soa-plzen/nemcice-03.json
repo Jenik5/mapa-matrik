@@ -1,0 +1,130 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nemcice-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/nemcice-03",
+ "signature": "Němčice 03",
+ "parish": "Němčice",
+ "records": {
+  "N": "1734–1776",
+  "O": "1727–1784",
+  "Z": "1720–1784"
+ },
+ "scans": 379,
+ "places": [
+  "Hůrka",
+  "Chanovice",
+  "Měcholupy",
+  "Mlynářovice",
+  "Mlýnské Struhadlo",
+  "Němčice",
+  "Pečetín",
+  "Petrovice",
+  "Petrovičky",
+  "Radochovy",
+  "Třebíšov",
+  "Újezd u Plánice",
+  "Zbyslav"
+ ],
+ "place_codes": {
+  "Hůrka": 406112,
+  "Chanovice": 50636,
+  "Měcholupy": 134422,
+  "Mlynářovice": 173959,
+  "Mlýnské Struhadlo": 173967,
+  "Němčice": 102989,
+  "Pečetín": 100757,
+  "Petrovice": 92487,
+  "Petrovičky": 134431,
+  "Radochovy": 138193,
+  "Třebíšov": 102997,
+  "Újezd u Plánice": 173975,
+  "Zbyslav": 191990
+ },
+ "points": [
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1751,
+   "year_to": 1752,
+   "months": "XII–IV",
+   "page": "fol. 75",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1752,
+   "year_to": 1753,
+   "months": "X–III",
+   "page": "fol. 77",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1756,
+   "months": "I–III",
+   "page": "fol. 89",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1756,
+   "months": "VI–IX",
+   "page": "94",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1757,
+   "year_to": 1758,
+   "months": "XI–II",
+   "page": "fol. 98",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1760,
+   "months": "V–VIII",
+   "page": "fol. 108",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1762,
+   "months": "VIII–IX",
+   "page": "fol. 126",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 191,
+   "type": "O",
+   "year": 1745,
+   "year_to": 1746,
+   "months": "VI–VI",
+   "page": "fol. 194",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 197,
+   "type": "O",
+   "year": 1752,
+   "year_to": 1753,
+   "months": "IV–I",
+   "page": "fol. 100",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

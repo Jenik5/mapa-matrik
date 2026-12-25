@@ -1,0 +1,155 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "53b9e44f-8ea9-42fa-ac5a-1ad36aef19b0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/53b9e44f-8ea9-42fa-ac5a-1ad36aef19b0",
+ "signature": "1422",
+ "parish": "Kunětice",
+ "records": {
+  "N": "1785–1797"
+ },
+ "scans": 76,
+ "places": [
+  "Kunětice",
+  "Němčice",
+  "Srch",
+  "Staré Hradiště",
+  "Nové Hradiště",
+  "Brozany",
+  "Ráby",
+  "Dolní Ráby"
+ ],
+ "place_codes": {
+  "Kunětice": 137171,
+  "Němčice": 137189,
+  "Srch": 153079,
+  "Staré Hradiště": 154369,
+  "Brozany": 154342,
+  "Ráby": 137197
+ },
+ "points": [
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1788,
+   "year_to": 1789,
+   "months": "VIII–VII",
+   "page": "68",
+   "place": "Nové Hradiště",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1789,
+   "year_to": 1791,
+   "months": "VIII–II",
+   "page": "69",
+   "place": "Nové Hradiště",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1791,
+   "year_to": 1792,
+   "months": "II–II",
+   "page": "70",
+   "place": "Nové Hradiště",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1792,
+   "months": "II–VIII",
+   "page": "71",
+   "place": "Nové Hradiště",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1792,
+   "year_to": 1793,
+   "months": "IX–III",
+   "page": "72",
+   "place": "Nové Hradiště",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1793,
+   "months": "IV–IX",
+   "page": "73",
+   "place": "Nové Hradiště",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1793,
+   "year_to": 1794,
+   "months": "X–VIII",
+   "page": "74",
+   "place": "Nové Hradiště",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1794,
+   "months": "VIII–XI",
+   "page": "75",
+   "place": "Nové Hradiště",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1794,
+   "year_to": 1795,
+   "months": "XII–V",
+   "page": "76",
+   "place": "Nové Hradiště",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1795,
+   "year_to": 1796,
+   "months": "V–VI",
+   "page": "77",
+   "place": "Nové Hradiště",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1796,
+   "year_to": 1797,
+   "months": "VIII–II",
+   "page": "70",
+   "place": "Nové Hradiště",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1785,
+   "months": "I–X",
+   "page": "71",
+   "place": "Brozany",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

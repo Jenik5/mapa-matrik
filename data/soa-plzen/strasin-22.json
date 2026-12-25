@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "strasin-22",
+ "url": "https://www.portafontium.eu/register/soap-pn/strasin-22",
+ "signature": "Strašín 22",
+ "parish": "Strašín",
+ "records": {
+  "N": "1836–1906"
+ },
+ "places": [
+  "Pohorsko"
+ ],
+ "place_codes": {
+  "Pohorsko": 104434
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1836,
+   "year_to": 1837,
+   "months": "VII–I",
+   "page": "1",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1850,
+   "months": "I–III",
+   "page": "26–27",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1856,
+   "months": "IX–XI",
+   "page": "56–57",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

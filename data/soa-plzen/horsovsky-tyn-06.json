@@ -1,0 +1,169 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "horsovsky-tyn-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/horsovsky-tyn-06",
+ "signature": "Horšovský Týn 06",
+ "parish": "Horšovský Týn",
+ "records": {
+  "N": "1709–1738",
+  "iN": "1709–1738",
+  "O": "1709–1738",
+  "Z": "1709–1738"
+ },
+ "places": [
+  "Borovice",
+  "Dolní Metelsko",
+  "Horšov",
+  "Horšovský Týn",
+  "Jeníkovice",
+  "Kocourov",
+  "Němčice",
+  "Podražnice",
+  "Polžice",
+  "Srby"
+ ],
+ "place_codes": {
+  "Borovice": 147320,
+  "Dolní Metelsko": 44938,
+  "Horšov": 44962,
+  "Jeníkovice": 170071,
+  "Kocourov": 44946,
+  "Němčice": 170097,
+  "Podražnice": 44954,
+  "Polžice": 153010,
+  "Srby": 153036
+ },
+ "points": [
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1712,
+   "year_to": 1714,
+   "months": "XI–XI",
+   "page": "fol. 79",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1714,
+   "year_to": 1716,
+   "months": "XI–VI",
+   "page": "fol. 80",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1716,
+   "year_to": 1717,
+   "months": "VII–XI",
+   "page": "fol. 81",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1727,
+   "year_to": 1728,
+   "months": "XI–X",
+   "page": "fol. 120",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1728,
+   "year_to": 1729,
+   "months": "XI–XI",
+   "page": "fol. 121",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1729,
+   "year_to": 1730,
+   "months": "XI–VII",
+   "page": "fol. 122",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1730,
+   "year_to": 1731,
+   "months": "XI–I",
+   "page": "fol. 123",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1731,
+   "months": "I–XI",
+   "page": "fol. 124",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1731,
+   "year_to": 1732,
+   "months": "XI–X",
+   "page": "fol. 125",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1732,
+   "year_to": 1733,
+   "months": "X–IV",
+   "page": "fol. 126",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1733,
+   "months": "IV–X",
+   "page": "fol. 127",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1733,
+   "year_to": 1735,
+   "months": "X–V",
+   "page": "fol. 128",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1735,
+   "months": "V–XI",
+   "page": "fol. 129",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1736,
+   "months": "XI–IX",
+   "page": "fol. 130",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

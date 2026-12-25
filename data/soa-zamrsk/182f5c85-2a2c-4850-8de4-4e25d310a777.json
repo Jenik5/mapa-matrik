@@ -1,0 +1,108 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "182f5c85-2a2c-4850-8de4-4e25d310a777",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/182f5c85-2a2c-4850-8de4-4e25d310a777",
+ "signature": "70-12",
+ "parish": "Jičín",
+ "records": {
+  "N": "1788–1845"
+ },
+ "scans": 345,
+ "places": [
+  "Jičín - Holínské Předměstí",
+  "Nové Město",
+  "Pražské Předměstí",
+  "Staré Město",
+  "Valdické Předměstí",
+  "Dvorce",
+  "Náchodsko",
+  "Robousy",
+  "Kacákova Lhota",
+  "Moravčice",
+  "Kbelnice",
+  "Zebín",
+  "Dílce",
+  "Soudná",
+  "Čejkovice"
+ ],
+ "place_codes": {
+  "Nové Město": 59595,
+  "Pražské Předměstí": 303607,
+  "Staré Město": 410217,
+  "Valdické Předměstí": 410225,
+  "Dvorce": 140201,
+  "Náchodsko": 410365,
+  "Robousy": 140228,
+  "Kacákova Lhota": 171786,
+  "Moravčice": 140210,
+  "Kbelnice": 124575,
+  "Dílce": 124532,
+  "Soudná": 410209,
+  "Čejkovice": 123731
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1798,
+   "months": "VI–VII",
+   "page": "112–113",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1803,
+   "months": "IV–X",
+   "page": "36–37",
+   "place": "Robousy",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1804,
+   "months": "VII–X",
+   "page": "40–41",
+   "place": "Robousy",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1805,
+   "year_to": 1806,
+   "months": "V–IV",
+   "page": "44–45",
+   "place": "Robousy",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1807,
+   "months": "II–VIII",
+   "page": "48–49",
+   "place": "Robousy",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1810,
+   "year_to": 1811,
+   "months": "III–I",
+   "page": "58–59",
+   "place": "Robousy",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

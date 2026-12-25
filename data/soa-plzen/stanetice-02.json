@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stanetice-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/stanetice-02",
+ "signature": "Stanětice 02",
+ "parish": "Stanětice",
+ "records": {
+  "N": "1782–1814"
+ },
+ "scans": 120,
+ "places": [
+  "Hříchovice",
+  "Oprechtice",
+  "Sedlice",
+  "Stanětice",
+  "Úlíkov",
+  "Zahořany"
+ ],
+ "place_codes": {
+  "Hříchovice": 49034,
+  "Oprechtice": 112020,
+  "Sedlice": 146901,
+  "Stanětice": 153508,
+  "Úlíkov": 172561,
+  "Zahořany": 189928
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "XII–IV",
+   "page": "6–7",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

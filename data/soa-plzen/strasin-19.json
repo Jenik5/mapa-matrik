@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "strasin-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/strasin-19",
+ "signature": "Strašín 19",
+ "parish": "Strašín",
+ "records": {
+  "N": "1851–1888"
+ },
+ "places": [
+  "Strašín"
+ ],
+ "points": [
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1859,
+   "months": "I–V",
+   "page": "fol. 33",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1861,
+   "months": "II–XII",
+   "page": "fol. 37",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1863,
+   "months": "III–XI",
+   "page": "fol. 40",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1863,
+   "year_to": 1864,
+   "months": "XII–IV",
+   "page": "fol. 41",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1864,
+   "months": "V–XII",
+   "page": "fol. 42",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

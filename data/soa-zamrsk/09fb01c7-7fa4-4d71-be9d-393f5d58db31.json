@@ -1,0 +1,179 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "09fb01c7-7fa4-4d71-be9d-393f5d58db31",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/09fb01c7-7fa4-4d71-be9d-393f5d58db31",
+ "signature": "70-32",
+ "parish": "Jičín",
+ "records": {
+  "O": "1791–1845"
+ },
+ "scans": 178,
+ "places": [
+  "Jičín - Holínské Předměstí",
+  "Nové Město",
+  "Pražské Předměstí",
+  "Staré Město",
+  "Valdické Předměstí",
+  "Dvorce",
+  "Náchodsko",
+  "Robousy",
+  "Kacákova Lhota",
+  "Moravčice",
+  "Kbelnice",
+  "Dílce",
+  "Soudná",
+  "Čejkovice"
+ ],
+ "place_codes": {
+  "Nové Město": 59595,
+  "Pražské Předměstí": 303607,
+  "Staré Město": 410217,
+  "Valdické Předměstí": 410225,
+  "Dvorce": 140201,
+  "Náchodsko": 410365,
+  "Robousy": 140228,
+  "Kacákova Lhota": 171786,
+  "Moravčice": 140210,
+  "Kbelnice": 124575,
+  "Dílce": 124532,
+  "Soudná": 410209,
+  "Čejkovice": 123731
+ },
+ "points": [
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1794,
+   "year_to": 1797,
+   "months": "I–II",
+   "page": "132–133",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1798,
+   "year_to": 1801,
+   "months": "I–V",
+   "page": "134–135",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1801,
+   "year_to": 1803,
+   "months": "V–II",
+   "page": "136–137",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1803,
+   "year_to": 1805,
+   "months": "IV–VII",
+   "page": "138–139",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1805,
+   "year_to": 1808,
+   "months": "VIII–I",
+   "page": "140–141",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1808,
+   "year_to": 1811,
+   "months": "II–I",
+   "page": "142–143",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1823,
+   "year_to": 1825,
+   "months": "II–II",
+   "page": "154–155",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1825,
+   "year_to": 1826,
+   "months": "II–VIII",
+   "page": "156–157",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1826,
+   "year_to": 1827,
+   "months": "VIII–I",
+   "page": "162–163",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1827,
+   "year_to": 1828,
+   "months": "II–V",
+   "page": "164–165",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1836,
+   "months": "I–II",
+   "page": "182–183",
+   "place": "Robousy",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1836,
+   "months": "II–III",
+   "page": "184–185",
+   "place": "Robousy",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1837,
+   "months": "XI",
+   "page": "196–197",
+   "place": "Robousy",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1794,
+   "year_to": 1800,
+   "months": "II–VI",
+   "page": "214–215",
+   "place": "Kacákova Lhota",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

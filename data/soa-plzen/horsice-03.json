@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "horsice-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/horsice-03",
+ "signature": "Horšice 03",
+ "parish": "Horšice",
+ "records": {
+  "O": "1783–1806"
+ },
+ "scans": 34,
+ "places": [
+  "Dolce",
+  "Horšice",
+  "Týniště",
+  "Újezd",
+  "Zálesí"
+ ],
+ "place_codes": {
+  "Dolce": 44822,
+  "Horšice": 44831,
+  "Týniště": 44849,
+  "Újezd": 44857,
+  "Zálesí": 135968
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1806,
+   "months": "XI",
+   "page": "16–17",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

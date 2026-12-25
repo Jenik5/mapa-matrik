@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "desenice-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/desenice-15",
+ "signature": "Dešenice 15",
+ "parish": "Dešenice",
+ "records": {
+  "O": "1809–1879"
+ },
+ "places": [
+  "Dešenice"
+ ],
+ "place_codes": {
+  "Dešenice": 25640
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1826,
+   "year_to": 1827,
+   "months": "X–II",
+   "page": "fol. 22",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}

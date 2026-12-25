@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-01",
+ "signature": "Domažlice 01",
+ "parish": "Domažlice",
+ "records": {
+  "N": "1631–1693",
+  "O": "1637–1693",
+  "Z": "1677–1746"
+ },
+ "places": [
+  "Babylon",
+  "Bořice",
+  "Božkovy",
+  "Česká Kubice",
+  "Domažlice",
+  "Draženov",
+  "Fuchsova Huť",
+  "Havlovice",
+  "Chrastavice",
+  "Luženice",
+  "Milavče",
+  "Mlýneček",
+  "Mrákov",
+  "Nevolice",
+  "Nová Kubice",
+  "Nová Pasečnice",
+  "Nový Klíčov",
+  "Petrovice",
+  "Radonice",
+  "Smolov",
+  "Spáňov",
+  "Stará Pasečnice",
+  "Starý Klíčov",
+  "Stráž",
+  "Tlumačov",
+  "Újezd"
+ ],
+ "place_codes": {
+  "Babylon": 710,
+  "Bořice": 8184,
+  "Božkovy": 94498,
+  "Česká Kubice": 21369,
+  "Draženov": 32115,
+  "Havlovice": 37982,
+  "Chrastavice": 53902,
+  "Luženice": 89303,
+  "Milavče": 94501,
+  "Mlýneček": 66214,
+  "Mrákov": 100072,
+  "Nevolice": 104345,
+  "Nová Kubice": 21377,
+  "Nová Pasečnice": 405469,
+  "Nový Klíčov": 66222,
+  "Petrovice": 119954,
+  "Radonice": 138258,
+  "Smolov": 100081,
+  "Spáňov": 152773,
+  "Stará Pasečnice": 405477,
+  "Starý Klíčov": 66231,
+  "Stráž": 156345,
+  "Tlumačov": 167576,
+  "Újezd": 173622
+ },
+ "points": [
+  {
+   "scan": 320,
+   "type": "Z",
+   "year": 1715,
+   "months": "III–VIII",
+   "page": "583–584",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 321,
+   "type": "Z",
+   "year": 1715,
+   "months": "VIII–XI",
+   "page": "585–586",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
+  }
+ ]
+}
